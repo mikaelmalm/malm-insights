@@ -1,0 +1,623 @@
+Serie,Ver.nummer,Datum,Mottagare/avsändare,Transaktionstext,Konto,Kontonamn,Anställd,Kund,Leverantör,Debet,Kredit
+A,1,2024-04-01,,"Aktiekapital insättning",1930,Företagskonto,,,,SEK 25000,
+A,1,2024-04-01,,"Aktiekapital insättning",2080,Aktiekapital,,,,,SEK 25000
+B,2,2024-04-25,,"Kundfaktura 101",1510,Kundfordringar,,"Acme Corp",,SEK 137500,
+B,2,2024-04-25,,"Kundfaktura 101",3041,"Försäljning tjänster 25% moms",,"Acme Corp",,,SEK 110000
+B,2,2024-04-25,,"Kundfaktura 101",2611,"Utgående moms 25%",,"Acme Corp",,,SEK 27500
+E,3,2024-04-25,,"Månadskostnad redovisningssystem",6570,Bankkostnader,,,"Wint Accounting",SEK 2000,
+E,3,2024-04-25,,"Månadskostnad redovisningssystem",2641,"Ingående moms 25%",,,"Wint Accounting",SEK 500,
+E,3,2024-04-25,,"Månadskostnad redovisningssystem",1930,Företagskonto,,,"Wint Accounting",,SEK 2500
+E,4,2024-04-25,,"Telefon och internet",6210,Telekommunikation,,,Telia,SEK 400,
+E,4,2024-04-25,,"Telefon och internet",2641,"Ingående moms 25%",,,Telia,SEK 100,
+E,4,2024-04-25,,"Telefon och internet",1930,Företagskonto,,,Telia,,SEK 500
+K,5,2024-04-25,,"Löner företagsledare",7220,"Löner till företagsledare",,,,SEK 45000,
+K,5,2024-04-25,,"Löner företagsledare",1930,Företagskonto,,,,,SEK 31500
+K,5,2024-04-25,,"Löner företagsledare",2710,Personalskatt,,,,,SEK 13500
+K,6,2024-04-25,,"Lagstadgade sociala avgifter",7510,"Lagstadgade sociala avgifter",,,,SEK 14139,
+K,6,2024-04-25,,"Lagstadgade sociala avgifter",2731,"Avräkning lagstadgade sociala avgifter",,,,,SEK 14139
+E,7,2024-04-27,,"Kontorshyra Co-working",5010,Lokalhyra,,,"Fastighetspartner KB",SEK 6000,
+E,7,2024-04-27,,"Kontorshyra Co-working",1930,Företagskonto,,,"Fastighetspartner KB",,SEK 6000
+B,8,2024-04-28,"Acme Corp","Inbetalning faktura 101",1930,Företagskonto,,,,SEK 137500,
+B,8,2024-04-28,"Acme Corp","Inbetalning faktura 101",1510,Kundfordringar,,,,,SEK 137500
+E,9,2024-05-10,,"Inköp MacBook Pro & skärm",5410,Förbrukningsinventarier,,,Webhallen,SEK 24000,
+E,9,2024-05-10,,"Inköp MacBook Pro & skärm",2641,"Ingående moms 25%",,,Webhallen,SEK 6000,
+E,9,2024-05-10,,"Inköp MacBook Pro & skärm",1930,Företagskonto,,,Webhallen,,SEK 30000
+D,10,2024-05-12,,"Utbetalning skatter och moms",2710,Personalskatt,,,,SEK 13500,
+D,10,2024-05-12,,"Utbetalning skatter och moms",2731,"Avräkning lagstadgade sociala avgifter",,,,SEK 14139,
+D,10,2024-05-12,,"Utbetalning skatter och moms",2611,"Utgående moms 25%",,,,SEK 27500,
+D,10,2024-05-12,,"Utbetalning skatter och moms",2641,"Ingående moms 25%",,,,,SEK 600
+D,10,2024-05-12,Skatteverket,"Utbetalning skatter och moms",1930,Företagskonto,,,,,SEK 54539
+B,11,2024-05-25,,"Kundfaktura 102",1510,Kundfordringar,,"Acme Corp",,SEK 137500,
+B,11,2024-05-25,,"Kundfaktura 102",3041,"Försäljning tjänster 25% moms",,"Acme Corp",,,SEK 110000
+B,11,2024-05-25,,"Kundfaktura 102",2611,"Utgående moms 25%",,"Acme Corp",,,SEK 27500
+E,12,2024-05-25,,"Månadskostnad redovisningssystem",6570,Bankkostnader,,,"Wint Accounting",SEK 2000,
+E,12,2024-05-25,,"Månadskostnad redovisningssystem",2641,"Ingående moms 25%",,,"Wint Accounting",SEK 500,
+E,12,2024-05-25,,"Månadskostnad redovisningssystem",1930,Företagskonto,,,"Wint Accounting",,SEK 2500
+E,13,2024-05-25,,"Telefon och internet",6210,Telekommunikation,,,Telia,SEK 400,
+E,13,2024-05-25,,"Telefon och internet",2641,"Ingående moms 25%",,,Telia,SEK 100,
+E,13,2024-05-25,,"Telefon och internet",1930,Företagskonto,,,Telia,,SEK 500
+K,14,2024-05-25,,"Löner företagsledare",7220,"Löner till företagsledare",,,,SEK 45000,
+K,14,2024-05-25,,"Löner företagsledare",1930,Företagskonto,,,,,SEK 31500
+K,14,2024-05-25,,"Löner företagsledare",2710,Personalskatt,,,,,SEK 13500
+K,15,2024-05-25,,"Lagstadgade sociala avgifter",7510,"Lagstadgade sociala avgifter",,,,SEK 14139,
+K,15,2024-05-25,,"Lagstadgade sociala avgifter",2731,"Avräkning lagstadgade sociala avgifter",,,,,SEK 14139
+E,16,2024-05-27,,"Kontorshyra Co-working",5010,Lokalhyra,,,"Fastighetspartner KB",SEK 6000,
+E,16,2024-05-27,,"Kontorshyra Co-working",1930,Företagskonto,,,"Fastighetspartner KB",,SEK 6000
+B,17,2024-05-28,"Acme Corp","Inbetalning faktura 102",1930,Företagskonto,,,,SEK 137500,
+B,17,2024-05-28,"Acme Corp","Inbetalning faktura 102",1510,Kundfordringar,,,,,SEK 137500
+D,18,2024-06-12,,"Utbetalning skatter och moms",2710,Personalskatt,,,,SEK 13500,
+D,18,2024-06-12,,"Utbetalning skatter och moms",2731,"Avräkning lagstadgade sociala avgifter",,,,SEK 14139,
+D,18,2024-06-12,,"Utbetalning skatter och moms",2611,"Utgående moms 25%",,,,SEK 27500,
+D,18,2024-06-12,,"Utbetalning skatter och moms",2641,"Ingående moms 25%",,,,,SEK 600
+D,18,2024-06-12,Skatteverket,"Utbetalning skatter och moms",1930,Företagskonto,,,,,SEK 54539
+E,19,2024-06-15,,"Kundrepresentation affärslunch",6072,"Representation, ej avdragsgill",,,"Restaurang Malmgården",SEK 1200,
+E,19,2024-06-15,,"Kundrepresentation affärslunch",2641,"Ingående moms 25%",,,"Restaurang Malmgården",SEK 144,
+E,19,2024-06-15,,"Kundrepresentation affärslunch",1930,Företagskonto,,,"Restaurang Malmgården",,SEK 1344
+B,20,2024-06-25,,"Kundfaktura 103",1510,Kundfordringar,,"Acme Corp",,SEK 137500,
+B,20,2024-06-25,,"Kundfaktura 103",3041,"Försäljning tjänster 25% moms",,"Acme Corp",,,SEK 110000
+B,20,2024-06-25,,"Kundfaktura 103",2611,"Utgående moms 25%",,"Acme Corp",,,SEK 27500
+E,21,2024-06-25,,"Månadskostnad redovisningssystem",6570,Bankkostnader,,,"Wint Accounting",SEK 2000,
+E,21,2024-06-25,,"Månadskostnad redovisningssystem",2641,"Ingående moms 25%",,,"Wint Accounting",SEK 500,
+E,21,2024-06-25,,"Månadskostnad redovisningssystem",1930,Företagskonto,,,"Wint Accounting",,SEK 2500
+E,22,2024-06-25,,"Telefon och internet",6210,Telekommunikation,,,Telia,SEK 400,
+E,22,2024-06-25,,"Telefon och internet",2641,"Ingående moms 25%",,,Telia,SEK 100,
+E,22,2024-06-25,,"Telefon och internet",1930,Företagskonto,,,Telia,,SEK 500
+K,23,2024-06-25,,"Löner företagsledare",7220,"Löner till företagsledare",,,,SEK 45000,
+K,23,2024-06-25,,"Löner företagsledare",1930,Företagskonto,,,,,SEK 31500
+K,23,2024-06-25,,"Löner företagsledare",2710,Personalskatt,,,,,SEK 13500
+K,24,2024-06-25,,"Lagstadgade sociala avgifter",7510,"Lagstadgade sociala avgifter",,,,SEK 14139,
+K,24,2024-06-25,,"Lagstadgade sociala avgifter",2731,"Avräkning lagstadgade sociala avgifter",,,,,SEK 14139
+E,25,2024-06-27,,"Kontorshyra Co-working",5010,Lokalhyra,,,"Fastighetspartner KB",SEK 6000,
+E,25,2024-06-27,,"Kontorshyra Co-working",1930,Företagskonto,,,"Fastighetspartner KB",,SEK 6000
+B,26,2024-06-28,"Acme Corp","Inbetalning faktura 103",1930,Företagskonto,,,,SEK 137500,
+B,26,2024-06-28,"Acme Corp","Inbetalning faktura 103",1510,Kundfordringar,,,,,SEK 137500
+D,27,2024-07-12,,"Utbetalning skatter och moms",2710,Personalskatt,,,,SEK 13500,
+D,27,2024-07-12,,"Utbetalning skatter och moms",2731,"Avräkning lagstadgade sociala avgifter",,,,SEK 14139,
+D,27,2024-07-12,,"Utbetalning skatter och moms",2611,"Utgående moms 25%",,,,SEK 27500,
+D,27,2024-07-12,,"Utbetalning skatter och moms",2641,"Ingående moms 25%",,,,,SEK 600
+D,27,2024-07-12,Skatteverket,"Utbetalning skatter och moms",1930,Företagskonto,,,,,SEK 54539
+B,28,2024-07-25,,"Kundfaktura 104",1510,Kundfordringar,,"Acme Corp",,SEK 137500,
+B,28,2024-07-25,,"Kundfaktura 104",3041,"Försäljning tjänster 25% moms",,"Acme Corp",,,SEK 110000
+B,28,2024-07-25,,"Kundfaktura 104",2611,"Utgående moms 25%",,"Acme Corp",,,SEK 27500
+E,29,2024-07-25,,"Månadskostnad redovisningssystem",6570,Bankkostnader,,,"Wint Accounting",SEK 2000,
+E,29,2024-07-25,,"Månadskostnad redovisningssystem",2641,"Ingående moms 25%",,,"Wint Accounting",SEK 500,
+E,29,2024-07-25,,"Månadskostnad redovisningssystem",1930,Företagskonto,,,"Wint Accounting",,SEK 2500
+E,30,2024-07-25,,"Telefon och internet",6210,Telekommunikation,,,Telia,SEK 400,
+E,30,2024-07-25,,"Telefon och internet",2641,"Ingående moms 25%",,,Telia,SEK 100,
+E,30,2024-07-25,,"Telefon och internet",1930,Företagskonto,,,Telia,,SEK 500
+K,31,2024-07-25,,"Löner företagsledare",7220,"Löner till företagsledare",,,,SEK 45000,
+K,31,2024-07-25,,"Löner företagsledare",1930,Företagskonto,,,,,SEK 31500
+K,31,2024-07-25,,"Löner företagsledare",2710,Personalskatt,,,,,SEK 13500
+K,32,2024-07-25,,"Lagstadgade sociala avgifter",7510,"Lagstadgade sociala avgifter",,,,SEK 14139,
+K,32,2024-07-25,,"Lagstadgade sociala avgifter",2731,"Avräkning lagstadgade sociala avgifter",,,,,SEK 14139
+E,33,2024-07-27,,"Kontorshyra Co-working",5010,Lokalhyra,,,"Fastighetspartner KB",SEK 6000,
+E,33,2024-07-27,,"Kontorshyra Co-working",1930,Företagskonto,,,"Fastighetspartner KB",,SEK 6000
+B,34,2024-07-28,"Acme Corp","Inbetalning faktura 104",1930,Företagskonto,,,,SEK 137500,
+B,34,2024-07-28,"Acme Corp","Inbetalning faktura 104",1510,Kundfordringar,,,,,SEK 137500
+D,35,2024-08-12,,"Utbetalning skatter och moms",2710,Personalskatt,,,,SEK 13500,
+D,35,2024-08-12,,"Utbetalning skatter och moms",2731,"Avräkning lagstadgade sociala avgifter",,,,SEK 14139,
+D,35,2024-08-12,,"Utbetalning skatter och moms",2611,"Utgående moms 25%",,,,SEK 27500,
+D,35,2024-08-12,,"Utbetalning skatter och moms",2641,"Ingående moms 25%",,,,,SEK 600
+D,35,2024-08-12,Skatteverket,"Utbetalning skatter och moms",1930,Företagskonto,,,,,SEK 54539
+B,36,2024-08-25,,"Kundfaktura 105",1510,Kundfordringar,,"Acme Corp",,SEK 137500,
+B,36,2024-08-25,,"Kundfaktura 105",3041,"Försäljning tjänster 25% moms",,"Acme Corp",,,SEK 110000
+B,36,2024-08-25,,"Kundfaktura 105",2611,"Utgående moms 25%",,"Acme Corp",,,SEK 27500
+E,37,2024-08-25,,"Månadskostnad redovisningssystem",6570,Bankkostnader,,,"Wint Accounting",SEK 2000,
+E,37,2024-08-25,,"Månadskostnad redovisningssystem",2641,"Ingående moms 25%",,,"Wint Accounting",SEK 500,
+E,37,2024-08-25,,"Månadskostnad redovisningssystem",1930,Företagskonto,,,"Wint Accounting",,SEK 2500
+E,38,2024-08-25,,"Telefon och internet",6210,Telekommunikation,,,Telia,SEK 400,
+E,38,2024-08-25,,"Telefon och internet",2641,"Ingående moms 25%",,,Telia,SEK 100,
+E,38,2024-08-25,,"Telefon och internet",1930,Företagskonto,,,Telia,,SEK 500
+K,39,2024-08-25,,"Löner företagsledare",7220,"Löner till företagsledare",,,,SEK 45000,
+K,39,2024-08-25,,"Löner företagsledare",1930,Företagskonto,,,,,SEK 31500
+K,39,2024-08-25,,"Löner företagsledare",2710,Personalskatt,,,,,SEK 13500
+K,40,2024-08-25,,"Lagstadgade sociala avgifter",7510,"Lagstadgade sociala avgifter",,,,SEK 14139,
+K,40,2024-08-25,,"Lagstadgade sociala avgifter",2731,"Avräkning lagstadgade sociala avgifter",,,,,SEK 14139
+E,41,2024-08-27,,"Kontorshyra Co-working",5010,Lokalhyra,,,"Fastighetspartner KB",SEK 6000,
+E,41,2024-08-27,,"Kontorshyra Co-working",1930,Företagskonto,,,"Fastighetspartner KB",,SEK 6000
+B,42,2024-08-28,"Acme Corp","Inbetalning faktura 105",1930,Företagskonto,,,,SEK 137500,
+B,42,2024-08-28,"Acme Corp","Inbetalning faktura 105",1510,Kundfordringar,,,,,SEK 137500
+D,43,2024-09-12,,"Utbetalning skatter och moms",2710,Personalskatt,,,,SEK 13500,
+D,43,2024-09-12,,"Utbetalning skatter och moms",2731,"Avräkning lagstadgade sociala avgifter",,,,SEK 14139,
+D,43,2024-09-12,,"Utbetalning skatter och moms",2611,"Utgående moms 25%",,,,SEK 27500,
+D,43,2024-09-12,,"Utbetalning skatter och moms",2641,"Ingående moms 25%",,,,,SEK 600
+D,43,2024-09-12,Skatteverket,"Utbetalning skatter och moms",1930,Företagskonto,,,,,SEK 54539
+E,44,2024-09-15,,"Kundrepresentation affärslunch",6072,"Representation, ej avdragsgill",,,"Restaurang Malmgården",SEK 1200,
+E,44,2024-09-15,,"Kundrepresentation affärslunch",2641,"Ingående moms 25%",,,"Restaurang Malmgården",SEK 144,
+E,44,2024-09-15,,"Kundrepresentation affärslunch",1930,Företagskonto,,,"Restaurang Malmgården",,SEK 1344
+B,45,2024-09-25,,"Kundfaktura 106",1510,Kundfordringar,,"Acme Corp",,SEK 137500,
+B,45,2024-09-25,,"Kundfaktura 106",3041,"Försäljning tjänster 25% moms",,"Acme Corp",,,SEK 110000
+B,45,2024-09-25,,"Kundfaktura 106",2611,"Utgående moms 25%",,"Acme Corp",,,SEK 27500
+E,46,2024-09-25,,"Månadskostnad redovisningssystem",6570,Bankkostnader,,,"Wint Accounting",SEK 2000,
+E,46,2024-09-25,,"Månadskostnad redovisningssystem",2641,"Ingående moms 25%",,,"Wint Accounting",SEK 500,
+E,46,2024-09-25,,"Månadskostnad redovisningssystem",1930,Företagskonto,,,"Wint Accounting",,SEK 2500
+E,47,2024-09-25,,"Telefon och internet",6210,Telekommunikation,,,Telia,SEK 400,
+E,47,2024-09-25,,"Telefon och internet",2641,"Ingående moms 25%",,,Telia,SEK 100,
+E,47,2024-09-25,,"Telefon och internet",1930,Företagskonto,,,Telia,,SEK 500
+K,48,2024-09-25,,"Löner företagsledare",7220,"Löner till företagsledare",,,,SEK 45000,
+K,48,2024-09-25,,"Löner företagsledare",1930,Företagskonto,,,,,SEK 31500
+K,48,2024-09-25,,"Löner företagsledare",2710,Personalskatt,,,,,SEK 13500
+K,49,2024-09-25,,"Lagstadgade sociala avgifter",7510,"Lagstadgade sociala avgifter",,,,SEK 14139,
+K,49,2024-09-25,,"Lagstadgade sociala avgifter",2731,"Avräkning lagstadgade sociala avgifter",,,,,SEK 14139
+E,50,2024-09-27,,"Kontorshyra Co-working",5010,Lokalhyra,,,"Fastighetspartner KB",SEK 6000,
+E,50,2024-09-27,,"Kontorshyra Co-working",1930,Företagskonto,,,"Fastighetspartner KB",,SEK 6000
+B,51,2024-09-28,"Acme Corp","Inbetalning faktura 106",1930,Företagskonto,,,,SEK 137500,
+B,51,2024-09-28,"Acme Corp","Inbetalning faktura 106",1510,Kundfordringar,,,,,SEK 137500
+D,52,2024-10-12,,"Utbetalning skatter och moms",2710,Personalskatt,,,,SEK 13500,
+D,52,2024-10-12,,"Utbetalning skatter och moms",2731,"Avräkning lagstadgade sociala avgifter",,,,SEK 14139,
+D,52,2024-10-12,,"Utbetalning skatter och moms",2611,"Utgående moms 25%",,,,SEK 27500,
+D,52,2024-10-12,,"Utbetalning skatter och moms",2641,"Ingående moms 25%",,,,,SEK 600
+D,52,2024-10-12,Skatteverket,"Utbetalning skatter och moms",1930,Företagskonto,,,,,SEK 54539
+B,53,2024-10-25,,"Kundfaktura 107",1510,Kundfordringar,,"Acme Corp",,SEK 137500,
+B,53,2024-10-25,,"Kundfaktura 107",3041,"Försäljning tjänster 25% moms",,"Acme Corp",,,SEK 110000
+B,53,2024-10-25,,"Kundfaktura 107",2611,"Utgående moms 25%",,"Acme Corp",,,SEK 27500
+E,54,2024-10-25,,"Månadskostnad redovisningssystem",6570,Bankkostnader,,,"Wint Accounting",SEK 2000,
+E,54,2024-10-25,,"Månadskostnad redovisningssystem",2641,"Ingående moms 25%",,,"Wint Accounting",SEK 500,
+E,54,2024-10-25,,"Månadskostnad redovisningssystem",1930,Företagskonto,,,"Wint Accounting",,SEK 2500
+E,55,2024-10-25,,"Telefon och internet",6210,Telekommunikation,,,Telia,SEK 400,
+E,55,2024-10-25,,"Telefon och internet",2641,"Ingående moms 25%",,,Telia,SEK 100,
+E,55,2024-10-25,,"Telefon och internet",1930,Företagskonto,,,Telia,,SEK 500
+K,56,2024-10-25,,"Löner företagsledare",7220,"Löner till företagsledare",,,,SEK 45000,
+K,56,2024-10-25,,"Löner företagsledare",1930,Företagskonto,,,,,SEK 31500
+K,56,2024-10-25,,"Löner företagsledare",2710,Personalskatt,,,,,SEK 13500
+K,57,2024-10-25,,"Lagstadgade sociala avgifter",7510,"Lagstadgade sociala avgifter",,,,SEK 14139,
+K,57,2024-10-25,,"Lagstadgade sociala avgifter",2731,"Avräkning lagstadgade sociala avgifter",,,,,SEK 14139
+E,58,2024-10-27,,"Kontorshyra Co-working",5010,Lokalhyra,,,"Fastighetspartner KB",SEK 6000,
+E,58,2024-10-27,,"Kontorshyra Co-working",1930,Företagskonto,,,"Fastighetspartner KB",,SEK 6000
+B,59,2024-10-28,"Acme Corp","Inbetalning faktura 107",1930,Företagskonto,,,,SEK 137500,
+B,59,2024-10-28,"Acme Corp","Inbetalning faktura 107",1510,Kundfordringar,,,,,SEK 137500
+D,60,2024-11-12,,"Utbetalning skatter och moms",2710,Personalskatt,,,,SEK 13500,
+D,60,2024-11-12,,"Utbetalning skatter och moms",2731,"Avräkning lagstadgade sociala avgifter",,,,SEK 14139,
+D,60,2024-11-12,,"Utbetalning skatter och moms",2611,"Utgående moms 25%",,,,SEK 27500,
+D,60,2024-11-12,,"Utbetalning skatter och moms",2641,"Ingående moms 25%",,,,,SEK 600
+D,60,2024-11-12,Skatteverket,"Utbetalning skatter och moms",1930,Företagskonto,,,,,SEK 54539
+B,61,2024-11-25,,"Kundfaktura 108",1510,Kundfordringar,,"Acme Corp",,SEK 137500,
+B,61,2024-11-25,,"Kundfaktura 108",3041,"Försäljning tjänster 25% moms",,"Acme Corp",,,SEK 110000
+B,61,2024-11-25,,"Kundfaktura 108",2611,"Utgående moms 25%",,"Acme Corp",,,SEK 27500
+E,62,2024-11-25,,"Månadskostnad redovisningssystem",6570,Bankkostnader,,,"Wint Accounting",SEK 2000,
+E,62,2024-11-25,,"Månadskostnad redovisningssystem",2641,"Ingående moms 25%",,,"Wint Accounting",SEK 500,
+E,62,2024-11-25,,"Månadskostnad redovisningssystem",1930,Företagskonto,,,"Wint Accounting",,SEK 2500
+E,63,2024-11-25,,"Telefon och internet",6210,Telekommunikation,,,Telia,SEK 400,
+E,63,2024-11-25,,"Telefon och internet",2641,"Ingående moms 25%",,,Telia,SEK 100,
+E,63,2024-11-25,,"Telefon och internet",1930,Företagskonto,,,Telia,,SEK 500
+K,64,2024-11-25,,"Löner företagsledare",7220,"Löner till företagsledare",,,,SEK 45000,
+K,64,2024-11-25,,"Löner företagsledare",1930,Företagskonto,,,,,SEK 31500
+K,64,2024-11-25,,"Löner företagsledare",2710,Personalskatt,,,,,SEK 13500
+K,65,2024-11-25,,"Lagstadgade sociala avgifter",7510,"Lagstadgade sociala avgifter",,,,SEK 14139,
+K,65,2024-11-25,,"Lagstadgade sociala avgifter",2731,"Avräkning lagstadgade sociala avgifter",,,,,SEK 14139
+E,66,2024-11-27,,"Kontorshyra Co-working",5010,Lokalhyra,,,"Fastighetspartner KB",SEK 6000,
+E,66,2024-11-27,,"Kontorshyra Co-working",1930,Företagskonto,,,"Fastighetspartner KB",,SEK 6000
+B,67,2024-11-28,"Acme Corp","Inbetalning faktura 108",1930,Företagskonto,,,,SEK 137500,
+B,67,2024-11-28,"Acme Corp","Inbetalning faktura 108",1510,Kundfordringar,,,,,SEK 137500
+D,68,2024-12-12,,"Utbetalning skatter och moms",2710,Personalskatt,,,,SEK 13500,
+D,68,2024-12-12,,"Utbetalning skatter och moms",2731,"Avräkning lagstadgade sociala avgifter",,,,SEK 14139,
+D,68,2024-12-12,,"Utbetalning skatter och moms",2611,"Utgående moms 25%",,,,SEK 27500,
+D,68,2024-12-12,,"Utbetalning skatter och moms",2641,"Ingående moms 25%",,,,,SEK 600
+D,68,2024-12-12,Skatteverket,"Utbetalning skatter och moms",1930,Företagskonto,,,,,SEK 54539
+E,69,2024-12-15,,"Kundrepresentation affärslunch",6072,"Representation, ej avdragsgill",,,"Restaurang Malmgården",SEK 1200,
+E,69,2024-12-15,,"Kundrepresentation affärslunch",2641,"Ingående moms 25%",,,"Restaurang Malmgården",SEK 144,
+E,69,2024-12-15,,"Kundrepresentation affärslunch",1930,Företagskonto,,,"Restaurang Malmgården",,SEK 1344
+B,70,2024-12-25,,"Kundfaktura 109",1510,Kundfordringar,,"Acme Corp",,SEK 137500,
+B,70,2024-12-25,,"Kundfaktura 109",3041,"Försäljning tjänster 25% moms",,"Acme Corp",,,SEK 110000
+B,70,2024-12-25,,"Kundfaktura 109",2611,"Utgående moms 25%",,"Acme Corp",,,SEK 27500
+E,71,2024-12-25,,"Månadskostnad redovisningssystem",6570,Bankkostnader,,,"Wint Accounting",SEK 2000,
+E,71,2024-12-25,,"Månadskostnad redovisningssystem",2641,"Ingående moms 25%",,,"Wint Accounting",SEK 500,
+E,71,2024-12-25,,"Månadskostnad redovisningssystem",1930,Företagskonto,,,"Wint Accounting",,SEK 2500
+E,72,2024-12-25,,"Telefon och internet",6210,Telekommunikation,,,Telia,SEK 400,
+E,72,2024-12-25,,"Telefon och internet",2641,"Ingående moms 25%",,,Telia,SEK 100,
+E,72,2024-12-25,,"Telefon och internet",1930,Företagskonto,,,Telia,,SEK 500
+K,73,2024-12-25,,"Löner företagsledare",7220,"Löner till företagsledare",,,,SEK 45000,
+K,73,2024-12-25,,"Löner företagsledare",1930,Företagskonto,,,,,SEK 31500
+K,73,2024-12-25,,"Löner företagsledare",2710,Personalskatt,,,,,SEK 13500
+K,74,2024-12-25,,"Lagstadgade sociala avgifter",7510,"Lagstadgade sociala avgifter",,,,SEK 14139,
+K,74,2024-12-25,,"Lagstadgade sociala avgifter",2731,"Avräkning lagstadgade sociala avgifter",,,,,SEK 14139
+E,75,2024-12-27,,"Kontorshyra Co-working",5010,Lokalhyra,,,"Fastighetspartner KB",SEK 6000,
+E,75,2024-12-27,,"Kontorshyra Co-working",1930,Företagskonto,,,"Fastighetspartner KB",,SEK 6000
+B,76,2024-12-28,"Acme Corp","Inbetalning faktura 109",1930,Företagskonto,,,,SEK 137500,
+B,76,2024-12-28,"Acme Corp","Inbetalning faktura 109",1510,Kundfordringar,,,,,SEK 137500
+D,77,2025-01-12,,"Utbetalning skatter och moms",2710,Personalskatt,,,,SEK 13500,
+D,77,2025-01-12,,"Utbetalning skatter och moms",2731,"Avräkning lagstadgade sociala avgifter",,,,SEK 14139,
+D,77,2025-01-12,,"Utbetalning skatter och moms",2611,"Utgående moms 25%",,,,SEK 27500,
+D,77,2025-01-12,,"Utbetalning skatter och moms",2641,"Ingående moms 25%",,,,,SEK 600
+D,77,2025-01-12,Skatteverket,"Utbetalning skatter och moms",1930,Företagskonto,,,,,SEK 54539
+B,78,2025-01-25,,"Kundfaktura 110",1510,Kundfordringar,,"Acme Corp",,SEK 137500,
+B,78,2025-01-25,,"Kundfaktura 110",3041,"Försäljning tjänster 25% moms",,"Acme Corp",,,SEK 110000
+B,78,2025-01-25,,"Kundfaktura 110",2611,"Utgående moms 25%",,"Acme Corp",,,SEK 27500
+E,79,2025-01-25,,"Månadskostnad redovisningssystem",6570,Bankkostnader,,,"Wint Accounting",SEK 2000,
+E,79,2025-01-25,,"Månadskostnad redovisningssystem",2641,"Ingående moms 25%",,,"Wint Accounting",SEK 500,
+E,79,2025-01-25,,"Månadskostnad redovisningssystem",1930,Företagskonto,,,"Wint Accounting",,SEK 2500
+E,80,2025-01-25,,"Telefon och internet",6210,Telekommunikation,,,Telia,SEK 400,
+E,80,2025-01-25,,"Telefon och internet",2641,"Ingående moms 25%",,,Telia,SEK 100,
+E,80,2025-01-25,,"Telefon och internet",1930,Företagskonto,,,Telia,,SEK 500
+K,81,2025-01-25,,"Löner företagsledare",7220,"Löner till företagsledare",,,,SEK 45000,
+K,81,2025-01-25,,"Löner företagsledare",1930,Företagskonto,,,,,SEK 31500
+K,81,2025-01-25,,"Löner företagsledare",2710,Personalskatt,,,,,SEK 13500
+K,82,2025-01-25,,"Lagstadgade sociala avgifter",7510,"Lagstadgade sociala avgifter",,,,SEK 14139,
+K,82,2025-01-25,,"Lagstadgade sociala avgifter",2731,"Avräkning lagstadgade sociala avgifter",,,,,SEK 14139
+E,83,2025-01-27,,"Kontorshyra Co-working",5010,Lokalhyra,,,"Fastighetspartner KB",SEK 6000,
+E,83,2025-01-27,,"Kontorshyra Co-working",1930,Företagskonto,,,"Fastighetspartner KB",,SEK 6000
+B,84,2025-01-28,"Acme Corp","Inbetalning faktura 110",1930,Företagskonto,,,,SEK 137500,
+B,84,2025-01-28,"Acme Corp","Inbetalning faktura 110",1510,Kundfordringar,,,,,SEK 137500
+D,85,2025-02-12,,"Utbetalning skatter och moms",2710,Personalskatt,,,,SEK 13500,
+D,85,2025-02-12,,"Utbetalning skatter och moms",2731,"Avräkning lagstadgade sociala avgifter",,,,SEK 14139,
+D,85,2025-02-12,,"Utbetalning skatter och moms",2611,"Utgående moms 25%",,,,SEK 27500,
+D,85,2025-02-12,,"Utbetalning skatter och moms",2641,"Ingående moms 25%",,,,,SEK 600
+D,85,2025-02-12,Skatteverket,"Utbetalning skatter och moms",1930,Företagskonto,,,,,SEK 54539
+B,86,2025-02-25,,"Kundfaktura 111",1510,Kundfordringar,,"Acme Corp",,SEK 137500,
+B,86,2025-02-25,,"Kundfaktura 111",3041,"Försäljning tjänster 25% moms",,"Acme Corp",,,SEK 110000
+B,86,2025-02-25,,"Kundfaktura 111",2611,"Utgående moms 25%",,"Acme Corp",,,SEK 27500
+E,87,2025-02-25,,"Månadskostnad redovisningssystem",6570,Bankkostnader,,,"Wint Accounting",SEK 2000,
+E,87,2025-02-25,,"Månadskostnad redovisningssystem",2641,"Ingående moms 25%",,,"Wint Accounting",SEK 500,
+E,87,2025-02-25,,"Månadskostnad redovisningssystem",1930,Företagskonto,,,"Wint Accounting",,SEK 2500
+E,88,2025-02-25,,"Telefon och internet",6210,Telekommunikation,,,Telia,SEK 400,
+E,88,2025-02-25,,"Telefon och internet",2641,"Ingående moms 25%",,,Telia,SEK 100,
+E,88,2025-02-25,,"Telefon och internet",1930,Företagskonto,,,Telia,,SEK 500
+K,89,2025-02-25,,"Löner företagsledare",7220,"Löner till företagsledare",,,,SEK 45000,
+K,89,2025-02-25,,"Löner företagsledare",1930,Företagskonto,,,,,SEK 31500
+K,89,2025-02-25,,"Löner företagsledare",2710,Personalskatt,,,,,SEK 13500
+K,90,2025-02-25,,"Lagstadgade sociala avgifter",7510,"Lagstadgade sociala avgifter",,,,SEK 14139,
+K,90,2025-02-25,,"Lagstadgade sociala avgifter",2731,"Avräkning lagstadgade sociala avgifter",,,,,SEK 14139
+E,91,2025-02-27,,"Kontorshyra Co-working",5010,Lokalhyra,,,"Fastighetspartner KB",SEK 6000,
+E,91,2025-02-27,,"Kontorshyra Co-working",1930,Företagskonto,,,"Fastighetspartner KB",,SEK 6000
+B,92,2025-02-28,"Acme Corp","Inbetalning faktura 111",1930,Företagskonto,,,,SEK 137500,
+B,92,2025-02-28,"Acme Corp","Inbetalning faktura 111",1510,Kundfordringar,,,,,SEK 137500
+D,93,2025-03-12,,"Utbetalning skatter och moms",2710,Personalskatt,,,,SEK 13500,
+D,93,2025-03-12,,"Utbetalning skatter och moms",2731,"Avräkning lagstadgade sociala avgifter",,,,SEK 14139,
+D,93,2025-03-12,,"Utbetalning skatter och moms",2611,"Utgående moms 25%",,,,SEK 27500,
+D,93,2025-03-12,,"Utbetalning skatter och moms",2641,"Ingående moms 25%",,,,,SEK 600
+D,93,2025-03-12,Skatteverket,"Utbetalning skatter och moms",1930,Företagskonto,,,,,SEK 54539
+E,94,2025-03-15,,"Kundrepresentation affärslunch",6072,"Representation, ej avdragsgill",,,"Restaurang Malmgården",SEK 1200,
+E,94,2025-03-15,,"Kundrepresentation affärslunch",2641,"Ingående moms 25%",,,"Restaurang Malmgården",SEK 144,
+E,94,2025-03-15,,"Kundrepresentation affärslunch",1930,Företagskonto,,,"Restaurang Malmgården",,SEK 1344
+B,95,2025-03-25,,"Kundfaktura 112",1510,Kundfordringar,,"Acme Corp",,SEK 137500,
+B,95,2025-03-25,,"Kundfaktura 112",3041,"Försäljning tjänster 25% moms",,"Acme Corp",,,SEK 110000
+B,95,2025-03-25,,"Kundfaktura 112",2611,"Utgående moms 25%",,"Acme Corp",,,SEK 27500
+E,96,2025-03-25,,"Månadskostnad redovisningssystem",6570,Bankkostnader,,,"Wint Accounting",SEK 2000,
+E,96,2025-03-25,,"Månadskostnad redovisningssystem",2641,"Ingående moms 25%",,,"Wint Accounting",SEK 500,
+E,96,2025-03-25,,"Månadskostnad redovisningssystem",1930,Företagskonto,,,"Wint Accounting",,SEK 2500
+E,97,2025-03-25,,"Telefon och internet",6210,Telekommunikation,,,Telia,SEK 400,
+E,97,2025-03-25,,"Telefon och internet",2641,"Ingående moms 25%",,,Telia,SEK 100,
+E,97,2025-03-25,,"Telefon och internet",1930,Företagskonto,,,Telia,,SEK 500
+K,98,2025-03-25,,"Löner företagsledare",7220,"Löner till företagsledare",,,,SEK 45000,
+K,98,2025-03-25,,"Löner företagsledare",1930,Företagskonto,,,,,SEK 31500
+K,98,2025-03-25,,"Löner företagsledare",2710,Personalskatt,,,,,SEK 13500
+K,99,2025-03-25,,"Lagstadgade sociala avgifter",7510,"Lagstadgade sociala avgifter",,,,SEK 14139,
+K,99,2025-03-25,,"Lagstadgade sociala avgifter",2731,"Avräkning lagstadgade sociala avgifter",,,,,SEK 14139
+E,100,2025-03-27,,"Kontorshyra Co-working",5010,Lokalhyra,,,"Fastighetspartner KB",SEK 6000,
+E,100,2025-03-27,,"Kontorshyra Co-working",1930,Företagskonto,,,"Fastighetspartner KB",,SEK 6000
+B,101,2025-03-28,"Acme Corp","Inbetalning faktura 112",1930,Företagskonto,,,,SEK 137500,
+B,101,2025-03-28,"Acme Corp","Inbetalning faktura 112",1510,Kundfordringar,,,,,SEK 137500
+K,102,2025-03-31,,"Beräknad bolagsskatt 2024/2025",8910,"Skatt på årets resultat",,,,SEK 119796,
+K,102,2025-03-31,,"Beräknad bolagsskatt 2024/2025",2510,Skatteskulder,,,,,SEK 119796
+K,103,2025-03-31,,"Bokföring av årets vinst",8999,"Årets resultat",,,,SEK 461736,
+K,103,2025-03-31,,"Bokföring av årets vinst",2099,"Årets vinst",,,,,SEK 461736
+K,104,2025-03-31,,"Omföring av årets vinst till balanserad vinst",2099,"Årets vinst",,,,SEK 461736,
+K,104,2025-03-31,,"Omföring av årets vinst till balanserad vinst",2091,"Balanserad vinst eller förlust",,,,,SEK 461736
+B,105,2025-04-25,,"Kundfaktura 201",1510,Kundfordringar,,"Beta Corp",,SEK 162500,
+B,105,2025-04-25,,"Kundfaktura 201",3041,"Försäljning tjänster 25% moms",,"Beta Corp",,,SEK 130000
+B,105,2025-04-25,,"Kundfaktura 201",2611,"Utgående moms 25%",,"Beta Corp",,,SEK 32500
+E,106,2025-04-25,,"Månadskostnad redovisningssystem",6570,Bankkostnader,,,"Wint Accounting",SEK 2000,
+E,106,2025-04-25,,"Månadskostnad redovisningssystem",2641,"Ingående moms 25%",,,"Wint Accounting",SEK 500,
+E,106,2025-04-25,,"Månadskostnad redovisningssystem",1930,Företagskonto,,,"Wint Accounting",,SEK 2500
+E,107,2025-04-25,,"Telefon och internet",6210,Telekommunikation,,,Telia,SEK 400,
+E,107,2025-04-25,,"Telefon och internet",2641,"Ingående moms 25%",,,Telia,SEK 100,
+E,107,2025-04-25,,"Telefon och internet",1930,Företagskonto,,,Telia,,SEK 500
+K,108,2025-04-25,,"Löner företagsledare",7220,"Löner till företagsledare",,,,SEK 51250,
+K,108,2025-04-25,,"Löner företagsledare",1930,Företagskonto,,,,,SEK 35875
+K,108,2025-04-25,,"Löner företagsledare",2710,Personalskatt,,,,,SEK 15375
+K,109,2025-04-25,,"Lagstadgade sociala avgifter",7510,"Lagstadgade sociala avgifter",,,,SEK 16103,
+K,109,2025-04-25,,"Lagstadgade sociala avgifter",2731,"Avräkning lagstadgade sociala avgifter",,,,,SEK 16103
+E,110,2025-04-27,,"Kontorshyra Co-working",5010,Lokalhyra,,,"Fastighetspartner KB",SEK 6000,
+E,110,2025-04-27,,"Kontorshyra Co-working",1930,Företagskonto,,,"Fastighetspartner KB",,SEK 6000
+B,111,2025-04-28,"Beta Corp","Inbetalning faktura 201",1930,Företagskonto,,,,SEK 162500,
+B,111,2025-04-28,"Beta Corp","Inbetalning faktura 201",1510,Kundfordringar,,,,,SEK 162500
+D,112,2025-05-12,,"Utbetalning skatter och moms",2710,Personalskatt,,,,SEK 15375,
+D,112,2025-05-12,,"Utbetalning skatter och moms",2731,"Avräkning lagstadgade sociala avgifter",,,,SEK 16103,
+D,112,2025-05-12,,"Utbetalning skatter och moms",2611,"Utgående moms 25%",,,,SEK 32500,
+D,112,2025-05-12,,"Utbetalning skatter och moms",2641,"Ingående moms 25%",,,,,SEK 600
+D,112,2025-05-12,Skatteverket,"Utbetalning skatter och moms",1930,Företagskonto,,,,,SEK 63378
+B,113,2025-05-25,,"Kundfaktura 202",1510,Kundfordringar,,"Beta Corp",,SEK 162500,
+B,113,2025-05-25,,"Kundfaktura 202",3041,"Försäljning tjänster 25% moms",,"Beta Corp",,,SEK 130000
+B,113,2025-05-25,,"Kundfaktura 202",2611,"Utgående moms 25%",,"Beta Corp",,,SEK 32500
+E,114,2025-05-25,,"Månadskostnad redovisningssystem",6570,Bankkostnader,,,"Wint Accounting",SEK 2000,
+E,114,2025-05-25,,"Månadskostnad redovisningssystem",2641,"Ingående moms 25%",,,"Wint Accounting",SEK 500,
+E,114,2025-05-25,,"Månadskostnad redovisningssystem",1930,Företagskonto,,,"Wint Accounting",,SEK 2500
+E,115,2025-05-25,,"Telefon och internet",6210,Telekommunikation,,,Telia,SEK 400,
+E,115,2025-05-25,,"Telefon och internet",2641,"Ingående moms 25%",,,Telia,SEK 100,
+E,115,2025-05-25,,"Telefon och internet",1930,Företagskonto,,,Telia,,SEK 500
+K,116,2025-05-25,,"Löner företagsledare",7220,"Löner till företagsledare",,,,SEK 51250,
+K,116,2025-05-25,,"Löner företagsledare",1930,Företagskonto,,,,,SEK 35875
+K,116,2025-05-25,,"Löner företagsledare",2710,Personalskatt,,,,,SEK 15375
+K,117,2025-05-25,,"Lagstadgade sociala avgifter",7510,"Lagstadgade sociala avgifter",,,,SEK 16103,
+K,117,2025-05-25,,"Lagstadgade sociala avgifter",2731,"Avräkning lagstadgade sociala avgifter",,,,,SEK 16103
+E,118,2025-05-27,,"Kontorshyra Co-working",5010,Lokalhyra,,,"Fastighetspartner KB",SEK 6000,
+E,118,2025-05-27,,"Kontorshyra Co-working",1930,Företagskonto,,,"Fastighetspartner KB",,SEK 6000
+B,119,2025-05-28,"Beta Corp","Inbetalning faktura 202",1930,Företagskonto,,,,SEK 162500,
+B,119,2025-05-28,"Beta Corp","Inbetalning faktura 202",1510,Kundfordringar,,,,,SEK 162500
+D,120,2025-06-12,,"Utbetalning skatter och moms",2710,Personalskatt,,,,SEK 15375,
+D,120,2025-06-12,,"Utbetalning skatter och moms",2731,"Avräkning lagstadgade sociala avgifter",,,,SEK 16103,
+D,120,2025-06-12,,"Utbetalning skatter och moms",2611,"Utgående moms 25%",,,,SEK 32500,
+D,120,2025-06-12,,"Utbetalning skatter och moms",2641,"Ingående moms 25%",,,,,SEK 600
+D,120,2025-06-12,Skatteverket,"Utbetalning skatter och moms",1930,Företagskonto,,,,,SEK 63378
+E,121,2025-06-15,,"Kundrepresentation affärslunch",6072,"Representation, ej avdragsgill",,,"Restaurang Malmgården",SEK 1200,
+E,121,2025-06-15,,"Kundrepresentation affärslunch",2641,"Ingående moms 25%",,,"Restaurang Malmgården",SEK 144,
+E,121,2025-06-15,,"Kundrepresentation affärslunch",1930,Företagskonto,,,"Restaurang Malmgården",,SEK 1344
+B,122,2025-06-25,,"Kundfaktura 203",1510,Kundfordringar,,"Beta Corp",,SEK 162500,
+B,122,2025-06-25,,"Kundfaktura 203",3041,"Försäljning tjänster 25% moms",,"Beta Corp",,,SEK 130000
+B,122,2025-06-25,,"Kundfaktura 203",2611,"Utgående moms 25%",,"Beta Corp",,,SEK 32500
+E,123,2025-06-25,,"Månadskostnad redovisningssystem",6570,Bankkostnader,,,"Wint Accounting",SEK 2000,
+E,123,2025-06-25,,"Månadskostnad redovisningssystem",2641,"Ingående moms 25%",,,"Wint Accounting",SEK 500,
+E,123,2025-06-25,,"Månadskostnad redovisningssystem",1930,Företagskonto,,,"Wint Accounting",,SEK 2500
+E,124,2025-06-25,,"Telefon och internet",6210,Telekommunikation,,,Telia,SEK 400,
+E,124,2025-06-25,,"Telefon och internet",2641,"Ingående moms 25%",,,Telia,SEK 100,
+E,124,2025-06-25,,"Telefon och internet",1930,Företagskonto,,,Telia,,SEK 500
+K,125,2025-06-25,,"Löner företagsledare",7220,"Löner till företagsledare",,,,SEK 51250,
+K,125,2025-06-25,,"Löner företagsledare",1930,Företagskonto,,,,,SEK 35875
+K,125,2025-06-25,,"Löner företagsledare",2710,Personalskatt,,,,,SEK 15375
+K,126,2025-06-25,,"Lagstadgade sociala avgifter",7510,"Lagstadgade sociala avgifter",,,,SEK 16103,
+K,126,2025-06-25,,"Lagstadgade sociala avgifter",2731,"Avräkning lagstadgade sociala avgifter",,,,,SEK 16103
+E,127,2025-06-27,,"Kontorshyra Co-working",5010,Lokalhyra,,,"Fastighetspartner KB",SEK 6000,
+E,127,2025-06-27,,"Kontorshyra Co-working",1930,Företagskonto,,,"Fastighetspartner KB",,SEK 6000
+B,128,2025-06-28,"Beta Corp","Inbetalning faktura 203",1930,Företagskonto,,,,SEK 162500,
+B,128,2025-06-28,"Beta Corp","Inbetalning faktura 203",1510,Kundfordringar,,,,,SEK 162500
+D,129,2025-07-12,,"Utbetalning skatter och moms",2710,Personalskatt,,,,SEK 15375,
+D,129,2025-07-12,,"Utbetalning skatter och moms",2731,"Avräkning lagstadgade sociala avgifter",,,,SEK 16103,
+D,129,2025-07-12,,"Utbetalning skatter och moms",2611,"Utgående moms 25%",,,,SEK 32500,
+D,129,2025-07-12,,"Utbetalning skatter och moms",2641,"Ingående moms 25%",,,,,SEK 600
+D,129,2025-07-12,Skatteverket,"Utbetalning skatter och moms",1930,Företagskonto,,,,,SEK 63378
+B,130,2025-07-25,,"Kundfaktura 204",1510,Kundfordringar,,"Beta Corp",,SEK 162500,
+B,130,2025-07-25,,"Kundfaktura 204",3041,"Försäljning tjänster 25% moms",,"Beta Corp",,,SEK 130000
+B,130,2025-07-25,,"Kundfaktura 204",2611,"Utgående moms 25%",,"Beta Corp",,,SEK 32500
+E,131,2025-07-25,,"Månadskostnad redovisningssystem",6570,Bankkostnader,,,"Wint Accounting",SEK 2000,
+E,131,2025-07-25,,"Månadskostnad redovisningssystem",2641,"Ingående moms 25%",,,"Wint Accounting",SEK 500,
+E,131,2025-07-25,,"Månadskostnad redovisningssystem",1930,Företagskonto,,,"Wint Accounting",,SEK 2500
+E,132,2025-07-25,,"Telefon och internet",6210,Telekommunikation,,,Telia,SEK 400,
+E,132,2025-07-25,,"Telefon och internet",2641,"Ingående moms 25%",,,Telia,SEK 100,
+E,132,2025-07-25,,"Telefon och internet",1930,Företagskonto,,,Telia,,SEK 500
+K,133,2025-07-25,,"Löner företagsledare",7220,"Löner till företagsledare",,,,SEK 51250,
+K,133,2025-07-25,,"Löner företagsledare",1930,Företagskonto,,,,,SEK 35875
+K,133,2025-07-25,,"Löner företagsledare",2710,Personalskatt,,,,,SEK 15375
+K,134,2025-07-25,,"Lagstadgade sociala avgifter",7510,"Lagstadgade sociala avgifter",,,,SEK 16103,
+K,134,2025-07-25,,"Lagstadgade sociala avgifter",2731,"Avräkning lagstadgade sociala avgifter",,,,,SEK 16103
+E,135,2025-07-27,,"Kontorshyra Co-working",5010,Lokalhyra,,,"Fastighetspartner KB",SEK 6000,
+E,135,2025-07-27,,"Kontorshyra Co-working",1930,Företagskonto,,,"Fastighetspartner KB",,SEK 6000
+B,136,2025-07-28,"Beta Corp","Inbetalning faktura 204",1930,Företagskonto,,,,SEK 162500,
+B,136,2025-07-28,"Beta Corp","Inbetalning faktura 204",1510,Kundfordringar,,,,,SEK 162500
+D,137,2025-08-12,,"Utbetalning skatter och moms",2710,Personalskatt,,,,SEK 15375,
+D,137,2025-08-12,,"Utbetalning skatter och moms",2731,"Avräkning lagstadgade sociala avgifter",,,,SEK 16103,
+D,137,2025-08-12,,"Utbetalning skatter och moms",2611,"Utgående moms 25%",,,,SEK 32500,
+D,137,2025-08-12,,"Utbetalning skatter och moms",2641,"Ingående moms 25%",,,,,SEK 600
+D,137,2025-08-12,Skatteverket,"Utbetalning skatter och moms",1930,Företagskonto,,,,,SEK 63378
+B,138,2025-08-25,,"Kundfaktura 205",1510,Kundfordringar,,"Beta Corp",,SEK 162500,
+B,138,2025-08-25,,"Kundfaktura 205",3041,"Försäljning tjänster 25% moms",,"Beta Corp",,,SEK 130000
+B,138,2025-08-25,,"Kundfaktura 205",2611,"Utgående moms 25%",,"Beta Corp",,,SEK 32500
+E,139,2025-08-25,,"Månadskostnad redovisningssystem",6570,Bankkostnader,,,"Wint Accounting",SEK 2000,
+E,139,2025-08-25,,"Månadskostnad redovisningssystem",2641,"Ingående moms 25%",,,"Wint Accounting",SEK 500,
+E,139,2025-08-25,,"Månadskostnad redovisningssystem",1930,Företagskonto,,,"Wint Accounting",,SEK 2500
+E,140,2025-08-25,,"Telefon och internet",6210,Telekommunikation,,,Telia,SEK 400,
+E,140,2025-08-25,,"Telefon och internet",2641,"Ingående moms 25%",,,Telia,SEK 100,
+E,140,2025-08-25,,"Telefon och internet",1930,Företagskonto,,,Telia,,SEK 500
+K,141,2025-08-25,,"Löner företagsledare",7220,"Löner till företagsledare",,,,SEK 51250,
+K,141,2025-08-25,,"Löner företagsledare",1930,Företagskonto,,,,,SEK 35875
+K,141,2025-08-25,,"Löner företagsledare",2710,Personalskatt,,,,,SEK 15375
+K,142,2025-08-25,,"Lagstadgade sociala avgifter",7510,"Lagstadgade sociala avgifter",,,,SEK 16103,
+K,142,2025-08-25,,"Lagstadgade sociala avgifter",2731,"Avräkning lagstadgade sociala avgifter",,,,,SEK 16103
+E,143,2025-08-27,,"Kontorshyra Co-working",5010,Lokalhyra,,,"Fastighetspartner KB",SEK 6000,
+E,143,2025-08-27,,"Kontorshyra Co-working",1930,Företagskonto,,,"Fastighetspartner KB",,SEK 6000
+B,144,2025-08-28,"Beta Corp","Inbetalning faktura 205",1930,Företagskonto,,,,SEK 162500,
+B,144,2025-08-28,"Beta Corp","Inbetalning faktura 205",1510,Kundfordringar,,,,,SEK 162500
+D,145,2025-09-12,,"Utbetalning skatter och moms",2710,Personalskatt,,,,SEK 15375,
+D,145,2025-09-12,,"Utbetalning skatter och moms",2731,"Avräkning lagstadgade sociala avgifter",,,,SEK 16103,
+D,145,2025-09-12,,"Utbetalning skatter och moms",2611,"Utgående moms 25%",,,,SEK 32500,
+D,145,2025-09-12,,"Utbetalning skatter och moms",2641,"Ingående moms 25%",,,,,SEK 600
+D,145,2025-09-12,Skatteverket,"Utbetalning skatter och moms",1930,Företagskonto,,,,,SEK 63378
+E,146,2025-09-15,,"Kundrepresentation affärslunch",6072,"Representation, ej avdragsgill",,,"Restaurang Malmgården",SEK 1200,
+E,146,2025-09-15,,"Kundrepresentation affärslunch",2641,"Ingående moms 25%",,,"Restaurang Malmgården",SEK 144,
+E,146,2025-09-15,,"Kundrepresentation affärslunch",1930,Företagskonto,,,"Restaurang Malmgården",,SEK 1344
+B,147,2025-09-25,,"Kundfaktura 206",1510,Kundfordringar,,"Beta Corp",,SEK 162500,
+B,147,2025-09-25,,"Kundfaktura 206",3041,"Försäljning tjänster 25% moms",,"Beta Corp",,,SEK 130000
+B,147,2025-09-25,,"Kundfaktura 206",2611,"Utgående moms 25%",,"Beta Corp",,,SEK 32500
+E,148,2025-09-25,,"Månadskostnad redovisningssystem",6570,Bankkostnader,,,"Wint Accounting",SEK 2000,
+E,148,2025-09-25,,"Månadskostnad redovisningssystem",2641,"Ingående moms 25%",,,"Wint Accounting",SEK 500,
+E,148,2025-09-25,,"Månadskostnad redovisningssystem",1930,Företagskonto,,,"Wint Accounting",,SEK 2500
+E,149,2025-09-25,,"Telefon och internet",6210,Telekommunikation,,,Telia,SEK 400,
+E,149,2025-09-25,,"Telefon och internet",2641,"Ingående moms 25%",,,Telia,SEK 100,
+E,149,2025-09-25,,"Telefon och internet",1930,Företagskonto,,,Telia,,SEK 500
+K,150,2025-09-25,,"Löner företagsledare",7220,"Löner till företagsledare",,,,SEK 51250,
+K,150,2025-09-25,,"Löner företagsledare",1930,Företagskonto,,,,,SEK 35875
+K,150,2025-09-25,,"Löner företagsledare",2710,Personalskatt,,,,,SEK 15375
+K,151,2025-09-25,,"Lagstadgade sociala avgifter",7510,"Lagstadgade sociala avgifter",,,,SEK 16103,
+K,151,2025-09-25,,"Lagstadgade sociala avgifter",2731,"Avräkning lagstadgade sociala avgifter",,,,,SEK 16103
+E,152,2025-09-27,,"Kontorshyra Co-working",5010,Lokalhyra,,,"Fastighetspartner KB",SEK 6000,
+E,152,2025-09-27,,"Kontorshyra Co-working",1930,Företagskonto,,,"Fastighetspartner KB",,SEK 6000
+B,153,2025-09-28,"Beta Corp","Inbetalning faktura 206",1930,Företagskonto,,,,SEK 162500,
+B,153,2025-09-28,"Beta Corp","Inbetalning faktura 206",1510,Kundfordringar,,,,,SEK 162500
+D,154,2025-10-12,,"Utbetalning skatter och moms",2710,Personalskatt,,,,SEK 15375,
+D,154,2025-10-12,,"Utbetalning skatter och moms",2731,"Avräkning lagstadgade sociala avgifter",,,,SEK 16103,
+D,154,2025-10-12,,"Utbetalning skatter och moms",2611,"Utgående moms 25%",,,,SEK 32500,
+D,154,2025-10-12,,"Utbetalning skatter och moms",2641,"Ingående moms 25%",,,,,SEK 600
+D,154,2025-10-12,Skatteverket,"Utbetalning skatter och moms",1930,Företagskonto,,,,,SEK 63378
+B,155,2025-10-25,,"Kundfaktura 207",1510,Kundfordringar,,"Beta Corp",,SEK 162500,
+B,155,2025-10-25,,"Kundfaktura 207",3041,"Försäljning tjänster 25% moms",,"Beta Corp",,,SEK 130000
+B,155,2025-10-25,,"Kundfaktura 207",2611,"Utgående moms 25%",,"Beta Corp",,,SEK 32500
+E,156,2025-10-25,,"Månadskostnad redovisningssystem",6570,Bankkostnader,,,"Wint Accounting",SEK 2000,
+E,156,2025-10-25,,"Månadskostnad redovisningssystem",2641,"Ingående moms 25%",,,"Wint Accounting",SEK 500,
+E,156,2025-10-25,,"Månadskostnad redovisningssystem",1930,Företagskonto,,,"Wint Accounting",,SEK 2500
+E,157,2025-10-25,,"Telefon och internet",6210,Telekommunikation,,,Telia,SEK 400,
+E,157,2025-10-25,,"Telefon och internet",2641,"Ingående moms 25%",,,Telia,SEK 100,
+E,157,2025-10-25,,"Telefon och internet",1930,Företagskonto,,,Telia,,SEK 500
+K,158,2025-10-25,,"Löner företagsledare",7220,"Löner till företagsledare",,,,SEK 51250,
+K,158,2025-10-25,,"Löner företagsledare",1930,Företagskonto,,,,,SEK 35875
+K,158,2025-10-25,,"Löner företagsledare",2710,Personalskatt,,,,,SEK 15375
+K,159,2025-10-25,,"Lagstadgade sociala avgifter",7510,"Lagstadgade sociala avgifter",,,,SEK 16103,
+K,159,2025-10-25,,"Lagstadgade sociala avgifter",2731,"Avräkning lagstadgade sociala avgifter",,,,,SEK 16103
+E,160,2025-10-27,,"Kontorshyra Co-working",5010,Lokalhyra,,,"Fastighetspartner KB",SEK 6000,
+E,160,2025-10-27,,"Kontorshyra Co-working",1930,Företagskonto,,,"Fastighetspartner KB",,SEK 6000
+B,161,2025-10-28,"Beta Corp","Inbetalning faktura 207",1930,Företagskonto,,,,SEK 162500,
+B,161,2025-10-28,"Beta Corp","Inbetalning faktura 207",1510,Kundfordringar,,,,,SEK 162500
+E,162,2025-11-10,,"Inköp Mobiltelefon iPhone",5410,Förbrukningsinventarier,,,"Apple Store",SEK 12000,
+E,162,2025-11-10,,"Inköp Mobiltelefon iPhone",2641,"Ingående moms 25%",,,"Apple Store",SEK 3000,
+E,162,2025-11-10,,"Inköp Mobiltelefon iPhone",1930,Företagskonto,,,"Apple Store",,SEK 15000
+D,163,2025-11-12,,"Utbetalning skatter och moms",2710,Personalskatt,,,,SEK 15375,
+D,163,2025-11-12,,"Utbetalning skatter och moms",2731,"Avräkning lagstadgade sociala avgifter",,,,SEK 16103,
+D,163,2025-11-12,,"Utbetalning skatter och moms",2611,"Utgående moms 25%",,,,SEK 32500,
+D,163,2025-11-12,,"Utbetalning skatter och moms",2641,"Ingående moms 25%",,,,,SEK 600
+D,163,2025-11-12,Skatteverket,"Utbetalning skatter och moms",1930,Företagskonto,,,,,SEK 63378
+B,164,2025-11-25,,"Kundfaktura 208",1510,Kundfordringar,,"Beta Corp",,SEK 162500,
+B,164,2025-11-25,,"Kundfaktura 208",3041,"Försäljning tjänster 25% moms",,"Beta Corp",,,SEK 130000
+B,164,2025-11-25,,"Kundfaktura 208",2611,"Utgående moms 25%",,"Beta Corp",,,SEK 32500
+E,165,2025-11-25,,"Månadskostnad redovisningssystem",6570,Bankkostnader,,,"Wint Accounting",SEK 2000,
+E,165,2025-11-25,,"Månadskostnad redovisningssystem",2641,"Ingående moms 25%",,,"Wint Accounting",SEK 500,
+E,165,2025-11-25,,"Månadskostnad redovisningssystem",1930,Företagskonto,,,"Wint Accounting",,SEK 2500
+E,166,2025-11-25,,"Telefon och internet",6210,Telekommunikation,,,Telia,SEK 400,
+E,166,2025-11-25,,"Telefon och internet",2641,"Ingående moms 25%",,,Telia,SEK 100,
+E,166,2025-11-25,,"Telefon och internet",1930,Företagskonto,,,Telia,,SEK 500
+K,167,2025-11-25,,"Löner företagsledare",7220,"Löner till företagsledare",,,,SEK 51250,
+K,167,2025-11-25,,"Löner företagsledare",1930,Företagskonto,,,,,SEK 35875
+K,167,2025-11-25,,"Löner företagsledare",2710,Personalskatt,,,,,SEK 15375
+K,168,2025-11-25,,"Lagstadgade sociala avgifter",7510,"Lagstadgade sociala avgifter",,,,SEK 16103,
+K,168,2025-11-25,,"Lagstadgade sociala avgifter",2731,"Avräkning lagstadgade sociala avgifter",,,,,SEK 16103
+E,169,2025-11-27,,"Kontorshyra Co-working",5010,Lokalhyra,,,"Fastighetspartner KB",SEK 6000,
+E,169,2025-11-27,,"Kontorshyra Co-working",1930,Företagskonto,,,"Fastighetspartner KB",,SEK 6000
+B,170,2025-11-28,"Beta Corp","Inbetalning faktura 208",1930,Företagskonto,,,,SEK 162500,
+B,170,2025-11-28,"Beta Corp","Inbetalning faktura 208",1510,Kundfordringar,,,,,SEK 162500
+D,171,2025-12-12,,"Utbetalning skatter och moms",2710,Personalskatt,,,,SEK 15375,
+D,171,2025-12-12,,"Utbetalning skatter och moms",2731,"Avräkning lagstadgade sociala avgifter",,,,SEK 16103,
+D,171,2025-12-12,,"Utbetalning skatter och moms",2611,"Utgående moms 25%",,,,SEK 32500,
+D,171,2025-12-12,,"Utbetalning skatter och moms",2641,"Ingående moms 25%",,,,,SEK 600
+D,171,2025-12-12,Skatteverket,"Utbetalning skatter och moms",1930,Företagskonto,,,,,SEK 63378
+E,172,2025-12-15,,"Kundrepresentation affärslunch",6072,"Representation, ej avdragsgill",,,"Restaurang Malmgården",SEK 1200,
+E,172,2025-12-15,,"Kundrepresentation affärslunch",2641,"Ingående moms 25%",,,"Restaurang Malmgården",SEK 144,
+E,172,2025-12-15,,"Kundrepresentation affärslunch",1930,Företagskonto,,,"Restaurang Malmgården",,SEK 1344
+B,173,2025-12-25,,"Kundfaktura 209",1510,Kundfordringar,,"Beta Corp",,SEK 162500,
+B,173,2025-12-25,,"Kundfaktura 209",3041,"Försäljning tjänster 25% moms",,"Beta Corp",,,SEK 130000
+B,173,2025-12-25,,"Kundfaktura 209",2611,"Utgående moms 25%",,"Beta Corp",,,SEK 32500
+E,174,2025-12-25,,"Månadskostnad redovisningssystem",6570,Bankkostnader,,,"Wint Accounting",SEK 2000,
+E,174,2025-12-25,,"Månadskostnad redovisningssystem",2641,"Ingående moms 25%",,,"Wint Accounting",SEK 500,
+E,174,2025-12-25,,"Månadskostnad redovisningssystem",1930,Företagskonto,,,"Wint Accounting",,SEK 2500
+E,175,2025-12-25,,"Telefon och internet",6210,Telekommunikation,,,Telia,SEK 400,
+E,175,2025-12-25,,"Telefon och internet",2641,"Ingående moms 25%",,,Telia,SEK 100,
+E,175,2025-12-25,,"Telefon och internet",1930,Företagskonto,,,Telia,,SEK 500
+K,176,2025-12-25,,"Löner företagsledare",7220,"Löner till företagsledare",,,,SEK 51250,
+K,176,2025-12-25,,"Löner företagsledare",1930,Företagskonto,,,,,SEK 35875
+K,176,2025-12-25,,"Löner företagsledare",2710,Personalskatt,,,,,SEK 15375
+K,177,2025-12-25,,"Lagstadgade sociala avgifter",7510,"Lagstadgade sociala avgifter",,,,SEK 16103,
+K,177,2025-12-25,,"Lagstadgade sociala avgifter",2731,"Avräkning lagstadgade sociala avgifter",,,,,SEK 16103
+E,178,2025-12-27,,"Kontorshyra Co-working",5010,Lokalhyra,,,"Fastighetspartner KB",SEK 6000,
+E,178,2025-12-27,,"Kontorshyra Co-working",1930,Företagskonto,,,"Fastighetspartner KB",,SEK 6000
+B,179,2025-12-28,"Beta Corp","Inbetalning faktura 209",1930,Företagskonto,,,,SEK 162500,
+B,179,2025-12-28,"Beta Corp","Inbetalning faktura 209",1510,Kundfordringar,,,,,SEK 162500
+D,180,2026-01-12,,"Utbetalning skatter och moms",2710,Personalskatt,,,,SEK 15375,
+D,180,2026-01-12,,"Utbetalning skatter och moms",2731,"Avräkning lagstadgade sociala avgifter",,,,SEK 16103,
+D,180,2026-01-12,,"Utbetalning skatter och moms",2611,"Utgående moms 25%",,,,SEK 32500,
+D,180,2026-01-12,,"Utbetalning skatter och moms",2641,"Ingående moms 25%",,,,,SEK 600
+D,180,2026-01-12,Skatteverket,"Utbetalning skatter och moms",1930,Företagskonto,,,,,SEK 63378
+B,181,2026-01-25,,"Kundfaktura 210",1510,Kundfordringar,,"Beta Corp",,SEK 162500,
+B,181,2026-01-25,,"Kundfaktura 210",3041,"Försäljning tjänster 25% moms",,"Beta Corp",,,SEK 130000
+B,181,2026-01-25,,"Kundfaktura 210",2611,"Utgående moms 25%",,"Beta Corp",,,SEK 32500
+E,182,2026-01-25,,"Månadskostnad redovisningssystem",6570,Bankkostnader,,,"Wint Accounting",SEK 2000,
+E,182,2026-01-25,,"Månadskostnad redovisningssystem",2641,"Ingående moms 25%",,,"Wint Accounting",SEK 500,
+E,182,2026-01-25,,"Månadskostnad redovisningssystem",1930,Företagskonto,,,"Wint Accounting",,SEK 2500
+E,183,2026-01-25,,"Telefon och internet",6210,Telekommunikation,,,Telia,SEK 400,
+E,183,2026-01-25,,"Telefon och internet",2641,"Ingående moms 25%",,,Telia,SEK 100,
+E,183,2026-01-25,,"Telefon och internet",1930,Företagskonto,,,Telia,,SEK 500
+K,184,2026-01-25,,"Löner företagsledare",7220,"Löner till företagsledare",,,,SEK 51250,
+K,184,2026-01-25,,"Löner företagsledare",1930,Företagskonto,,,,,SEK 35875
+K,184,2026-01-25,,"Löner företagsledare",2710,Personalskatt,,,,,SEK 15375
+K,185,2026-01-25,,"Lagstadgade sociala avgifter",7510,"Lagstadgade sociala avgifter",,,,SEK 16103,
+K,185,2026-01-25,,"Lagstadgade sociala avgifter",2731,"Avräkning lagstadgade sociala avgifter",,,,,SEK 16103
+E,186,2026-01-27,,"Kontorshyra Co-working",5010,Lokalhyra,,,"Fastighetspartner KB",SEK 6000,
+E,186,2026-01-27,,"Kontorshyra Co-working",1930,Företagskonto,,,"Fastighetspartner KB",,SEK 6000
+B,187,2026-01-28,"Beta Corp","Inbetalning faktura 210",1930,Företagskonto,,,,SEK 162500,
+B,187,2026-01-28,"Beta Corp","Inbetalning faktura 210",1510,Kundfordringar,,,,,SEK 162500
+D,188,2026-02-12,,"Utbetalning skatter och moms",2710,Personalskatt,,,,SEK 15375,
+D,188,2026-02-12,,"Utbetalning skatter och moms",2731,"Avräkning lagstadgade sociala avgifter",,,,SEK 16103,
+D,188,2026-02-12,,"Utbetalning skatter och moms",2611,"Utgående moms 25%",,,,SEK 32500,
+D,188,2026-02-12,,"Utbetalning skatter och moms",2641,"Ingående moms 25%",,,,,SEK 600
+D,188,2026-02-12,Skatteverket,"Utbetalning skatter och moms",1930,Företagskonto,,,,,SEK 63378
+E,189,2026-02-15,,"Kundrepresentation affärslunch",6072,"Representation, ej avdragsgill",,,"Restaurang Malmgården",SEK 1200,
+E,189,2026-02-15,,"Kundrepresentation affärslunch",2641,"Ingående moms 25%",,,"Restaurang Malmgården",SEK 144,
+E,189,2026-02-15,,"Kundrepresentation affärslunch",1930,Företagskonto,,,"Restaurang Malmgården",,SEK 1344
+B,190,2026-02-25,,"Kundfaktura 211",1510,Kundfordringar,,"Beta Corp",,SEK 162500,
+B,190,2026-02-25,,"Kundfaktura 211",3041,"Försäljning tjänster 25% moms",,"Beta Corp",,,SEK 130000
+B,190,2026-02-25,,"Kundfaktura 211",2611,"Utgående moms 25%",,"Beta Corp",,,SEK 32500
+E,191,2026-02-25,,"Månadskostnad redovisningssystem",6570,Bankkostnader,,,"Wint Accounting",SEK 2000,
+E,191,2026-02-25,,"Månadskostnad redovisningssystem",2641,"Ingående moms 25%",,,"Wint Accounting",SEK 500,
+E,191,2026-02-25,,"Månadskostnad redovisningssystem",1930,Företagskonto,,,"Wint Accounting",,SEK 2500
+E,192,2026-02-25,,"Telefon och internet",6210,Telekommunikation,,,Telia,SEK 400,
+E,192,2026-02-25,,"Telefon och internet",2641,"Ingående moms 25%",,,Telia,SEK 100,
+E,192,2026-02-25,,"Telefon och internet",1930,Företagskonto,,,Telia,,SEK 500
+K,193,2026-02-25,,"Löner företagsledare",7220,"Löner till företagsledare",,,,SEK 51250,
+K,193,2026-02-25,,"Löner företagsledare",1930,Företagskonto,,,,,SEK 35875
+K,193,2026-02-25,,"Löner företagsledare",2710,Personalskatt,,,,,SEK 15375
+K,194,2026-02-25,,"Lagstadgade sociala avgifter",7510,"Lagstadgade sociala avgifter",,,,SEK 16103,
+K,194,2026-02-25,,"Lagstadgade sociala avgifter",2731,"Avräkning lagstadgade sociala avgifter",,,,,SEK 16103
+E,195,2026-02-27,,"Kontorshyra Co-working",5010,Lokalhyra,,,"Fastighetspartner KB",SEK 6000,
+E,195,2026-02-27,,"Kontorshyra Co-working",1930,Företagskonto,,,"Fastighetspartner KB",,SEK 6000
+B,196,2026-02-28,"Beta Corp","Inbetalning faktura 211",1930,Företagskonto,,,,SEK 162500,
+B,196,2026-02-28,"Beta Corp","Inbetalning faktura 211",1510,Kundfordringar,,,,,SEK 162500
+D,197,2026-03-12,,"Utbetalning skatter och moms",2710,Personalskatt,,,,SEK 15375,
+D,197,2026-03-12,,"Utbetalning skatter och moms",2731,"Avräkning lagstadgade sociala avgifter",,,,SEK 16103,
+D,197,2026-03-12,,"Utbetalning skatter och moms",2611,"Utgående moms 25%",,,,SEK 32500,
+D,197,2026-03-12,,"Utbetalning skatter och moms",2641,"Ingående moms 25%",,,,,SEK 600
+D,197,2026-03-12,Skatteverket,"Utbetalning skatter och moms",1930,Företagskonto,,,,,SEK 63378
+B,198,2026-03-25,,"Kundfaktura 212",1510,Kundfordringar,,"Beta Corp",,SEK 162500,
+B,198,2026-03-25,,"Kundfaktura 212",3041,"Försäljning tjänster 25% moms",,"Beta Corp",,,SEK 130000
+B,198,2026-03-25,,"Kundfaktura 212",2611,"Utgående moms 25%",,"Beta Corp",,,SEK 32500
+E,199,2026-03-25,,"Månadskostnad redovisningssystem",6570,Bankkostnader,,,"Wint Accounting",SEK 2000,
+E,199,2026-03-25,,"Månadskostnad redovisningssystem",2641,"Ingående moms 25%",,,"Wint Accounting",SEK 500,
+E,199,2026-03-25,,"Månadskostnad redovisningssystem",1930,Företagskonto,,,"Wint Accounting",,SEK 2500
+E,200,2026-03-25,,"Telefon och internet",6210,Telekommunikation,,,Telia,SEK 400,
+E,200,2026-03-25,,"Telefon och internet",2641,"Ingående moms 25%",,,Telia,SEK 100,
+E,200,2026-03-25,,"Telefon och internet",1930,Företagskonto,,,Telia,,SEK 500
+K,201,2026-03-25,,"Löner företagsledare",7220,"Löner till företagsledare",,,,SEK 51250,
+K,201,2026-03-25,,"Löner företagsledare",1930,Företagskonto,,,,,SEK 35875
+K,201,2026-03-25,,"Löner företagsledare",2710,Personalskatt,,,,,SEK 15375
+K,202,2026-03-25,,"Lagstadgade sociala avgifter",7510,"Lagstadgade sociala avgifter",,,,SEK 16103,
+K,202,2026-03-25,,"Lagstadgade sociala avgifter",2731,"Avräkning lagstadgade sociala avgifter",,,,,SEK 16103
+E,203,2026-03-27,,"Kontorshyra Co-working",5010,Lokalhyra,,,"Fastighetspartner KB",SEK 6000,
+E,203,2026-03-27,,"Kontorshyra Co-working",1930,Företagskonto,,,"Fastighetspartner KB",,SEK 6000
+B,204,2026-03-28,"Beta Corp","Inbetalning faktura 212",1930,Företagskonto,,,,SEK 162500,
+B,204,2026-03-28,"Beta Corp","Inbetalning faktura 212",1510,Kundfordringar,,,,,SEK 162500
+D,205,2026-04-12,,"Utbetalning skatter och moms",2710,Personalskatt,,,,SEK 15375,
+D,205,2026-04-12,,"Utbetalning skatter och moms",2731,"Avräkning lagstadgade sociala avgifter",,,,SEK 16103,
+D,205,2026-04-12,,"Utbetalning skatter och moms",2611,"Utgående moms 25%",,,,SEK 32500,
+D,205,2026-04-12,,"Utbetalning skatter och moms",2641,"Ingående moms 25%",,,,,SEK 600
+D,205,2026-04-12,Skatteverket,"Utbetalning skatter och moms",1930,Företagskonto,,,,,SEK 63378
+B,206,2026-04-25,,"Kundfaktura 213",1510,Kundfordringar,,"Beta Corp",,SEK 162500,
+B,206,2026-04-25,,"Kundfaktura 213",3041,"Försäljning tjänster 25% moms",,"Beta Corp",,,SEK 130000
+B,206,2026-04-25,,"Kundfaktura 213",2611,"Utgående moms 25%",,"Beta Corp",,,SEK 32500
+E,207,2026-04-25,,"Månadskostnad redovisningssystem",6570,Bankkostnader,,,"Wint Accounting",SEK 2000,
+E,207,2026-04-25,,"Månadskostnad redovisningssystem",2641,"Ingående moms 25%",,,"Wint Accounting",SEK 500,
+E,207,2026-04-25,,"Månadskostnad redovisningssystem",1930,Företagskonto,,,"Wint Accounting",,SEK 2500
+E,208,2026-04-25,,"Telefon och internet",6210,Telekommunikation,,,Telia,SEK 400,
+E,208,2026-04-25,,"Telefon och internet",2641,"Ingående moms 25%",,,Telia,SEK 100,
+E,208,2026-04-25,,"Telefon och internet",1930,Företagskonto,,,Telia,,SEK 500
+K,209,2026-04-25,,"Löner företagsledare",7220,"Löner till företagsledare",,,,SEK 51250,
+K,209,2026-04-25,,"Löner företagsledare",1930,Företagskonto,,,,,SEK 35875
+K,209,2026-04-25,,"Löner företagsledare",2710,Personalskatt,,,,,SEK 15375
+K,210,2026-04-25,,"Lagstadgade sociala avgifter",7510,"Lagstadgade sociala avgifter",,,,SEK 16103,
+K,210,2026-04-25,,"Lagstadgade sociala avgifter",2731,"Avräkning lagstadgade sociala avgifter",,,,,SEK 16103
+B,211,2026-04-28,"Beta Corp","Inbetalning faktura 213",1930,Företagskonto,,,,SEK 162500,
+B,211,2026-04-28,"Beta Corp","Inbetalning faktura 213",1510,Kundfordringar,,,,,SEK 162500
+D,212,2026-05-12,,"Utbetalning skatter och moms",2710,Personalskatt,,,,SEK 15375,
+D,212,2026-05-12,,"Utbetalning skatter och moms",2731,"Avräkning lagstadgade sociala avgifter",,,,SEK 16103,
+D,212,2026-05-12,,"Utbetalning skatter och moms",2611,"Utgående moms 25%",,,,SEK 32500,
+D,212,2026-05-12,,"Utbetalning skatter och moms",2641,"Ingående moms 25%",,,,,SEK 600
+D,212,2026-05-12,Skatteverket,"Utbetalning skatter och moms",1930,Företagskonto,,,,,SEK 63378
+B,213,2026-05-25,,"Kundfaktura 214",1510,Kundfordringar,,"Beta Corp",,SEK 162500,
+B,213,2026-05-25,,"Kundfaktura 214",3041,"Försäljning tjänster 25% moms",,"Beta Corp",,,SEK 130000
+B,213,2026-05-25,,"Kundfaktura 214",2611,"Utgående moms 25%",,"Beta Corp",,,SEK 32500
+E,214,2026-05-25,,"Månadskostnad redovisningssystem",6570,Bankkostnader,,,"Wint Accounting",SEK 2000,
+E,214,2026-05-25,,"Månadskostnad redovisningssystem",2641,"Ingående moms 25%",,,"Wint Accounting",SEK 500,
+E,214,2026-05-25,,"Månadskostnad redovisningssystem",1930,Företagskonto,,,"Wint Accounting",,SEK 2500
+E,215,2026-05-25,,"Telefon och internet",6210,Telekommunikation,,,Telia,SEK 400,
+E,215,2026-05-25,,"Telefon och internet",2641,"Ingående moms 25%",,,Telia,SEK 100,
+E,215,2026-05-25,,"Telefon och internet",1930,Företagskonto,,,Telia,,SEK 500
+K,216,2026-05-25,,"Löner företagsledare",7220,"Löner till företagsledare",,,,SEK 51250,
+K,216,2026-05-25,,"Löner företagsledare",1930,Företagskonto,,,,,SEK 35875
+K,216,2026-05-25,,"Löner företagsledare",2710,Personalskatt,,,,,SEK 15375
+K,217,2026-05-25,,"Lagstadgade sociala avgifter",7510,"Lagstadgade sociala avgifter",,,,SEK 16103,
+K,217,2026-05-25,,"Lagstadgade sociala avgifter",2731,"Avräkning lagstadgade sociala avgifter",,,,,SEK 16103
+B,218,2026-05-28,"Beta Corp","Inbetalning faktura 214",1930,Företagskonto,,,,SEK 162500,
+B,218,2026-05-28,"Beta Corp","Inbetalning faktura 214",1510,Kundfordringar,,,,,SEK 162500

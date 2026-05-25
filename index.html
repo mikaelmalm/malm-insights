@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Malm Insights - Bokföringsanalys & Skatteplanering</title>
+  
+  <!-- Premium Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- ApexCharts for stunning dynamic charts -->
+  <script src="https://unpkg.com/apexcharts"></script>
+  
+  <!-- Custom Styling -->
+  <link rel="stylesheet" href="app.css">
+</head>
+<body>
+
+  <!-- Loading Overlay -->
+  <div id="loading-overlay" class="loading-overlay">
+    <div class="spinner-container">
+      <div class="spinner"></div>
+      <h2>Läser in bokföringsdata...</h2>
+      <p>Analyserar transaktioner och strukturerar räkneskapsår</p>
+    </div>
+  </div>
+
+  <!-- Sidebar Backdrop Overlay for Mobile Drawer -->
+  <div id="sidebar-overlay" class="sidebar-overlay"></div>
+
+  <!-- Main App Container -->
+  <div class="app-container">
+    
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <div class="logo-icon">💼</div>
+        <div class="logo-text">
+          <h1>Malm Insights</h1>
+          <span>Bokföringsanalys</span>
+        </div>
+      </div>
+      
+      <nav class="sidebar-nav">
+        <button class="nav-btn active" data-tab="dashboard">
+          <span class="icon">📊</span> Översikt
+        </button>
+        <button class="nav-btn" data-tab="vouchers">
+          <span class="icon">📑</span> Verifikat
+        </button>
+        <button class="nav-btn" data-tab="ledger">
+          <span class="icon">📖</span> Huvudbok
+        </button>
+        <button class="nav-btn" data-tab="reports">
+          <span class="icon">📋</span> Rapporter
+        </button>
+        <button class="nav-btn" data-tab="planning">
+          <span class="icon">💡</span> Skatteplanering
+        </button>
+      </nav>
+      
+      <div class="sidebar-footer">
+        <div class="active-db-info" style="margin-bottom: 12px; width: 100%;">
+          <div style="font-size: 0.65rem; color: hsl(var(--text-muted)); text-transform: uppercase; font-weight: 700; margin-bottom: 4px; display: flex; justify-content: space-between; align-items: center;">
+            <span>Aktiv data:</span>
+            <div style="display: flex; gap: 8px;">
+              <button id="reset-csv-btn" title="Återställ till serverns standardfil" style="background: none; border: none; color: hsl(var(--danger)); cursor: pointer; padding: 0 4px; font-size: 0.72rem; font-weight: 600; transition: color 0.15s; font-family: var(--font-family); display: none;">
+                Återställ
+              </button>
+              <button id="upload-csv-btn" title="Ladda upp ny CSV-fil" style="background: none; border: none; color: hsl(var(--primary)); cursor: pointer; padding: 0 4px; font-size: 0.72rem; font-weight: 600; transition: color 0.15s; font-family: var(--font-family);">
+                + Byt fil
+              </button>
+            </div>
+          </div>
+          <div id="active-csv-badge" style="font-size: 0.7rem; color: hsl(var(--text-main)); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; padding: 6px 10px; background: rgba(255,255,255,0.03); border-radius: var(--radius-sm); border: 1px solid rgba(255,255,255,0.06); display: flex; align-items: center; gap: 6px;">
+            <span>📁</span> <span id="active-csv-name" style="overflow: hidden; text-overflow: ellipsis;">Söker...</span>
+          </div>
+          <input type="file" id="csv-file-input" accept=".csv" style="display: none;">
+        </div>
+        <div class="bun-badge">
+          <span class="bun-dot">⚡</span> Driftas med Bun
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Content Area -->
+    <main class="main-content">
+      
+      <!-- Top Header / Navigation / Global Filters -->
+      <header class="main-header">
+        <div class="header-title" style="display: flex; align-items: center; gap: 14px;">
+          <button id="mobile-menu-toggle" class="mobile-menu-btn" title="Meny">☰</button>
+          <div>
+            <h2 id="current-tab-title" style="margin-bottom: 4px;">Översikt</h2>
+            <p id="current-tab-desc">Finansiell status och nyckeltal för bolaget</p>
+          </div>
+        </div>
+        
+        <div class="header-filters">
+          <!-- Fiscal Year Start Month Selector -->
+          <div class="filter-group">
+            <label for="fiscal-start-month">Bokslutsår startar:</label>
+            <div class="select-wrapper">
+              <select id="fiscal-start-month" style="width: 145px;">
+                <option value="0">Jan (Kalenderår)</option>
+                <option value="1">Februari</option>
+                <option value="2">Mars</option>
+                <option value="3" selected>April (Standard)</option>
+                <option value="4">Maj</option>
+                <option value="5">Juni</option>
+                <option value="6">Juli</option>
+                <option value="7">Augusti</option>
+                <option value="8">September</option>
+                <option value="9">Oktober</option>
+                <option value="10">November</option>
+                <option value="11">December</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Global Fiscal Year Selector -->
+          <div class="filter-group">
+            <label for="fiscal-year-select">Period / År:</label>
+            <div class="select-wrapper">
+              <select id="fiscal-year-select">
+                <option value="all">Alla tillgängliga år</option>
+              </select>
+            </div>
+          </div>
+          
+          <!-- Global Search -->
+          <div class="filter-group">
+            <label for="global-search">Sök transaktioner:</label>
+            <div class="search-wrapper">
+              <span class="search-icon">🔍</span>
+              <input type="text" id="global-search" placeholder="Sök transaktioner, konto, belopp...">
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- VIEW 1: Dashboard (Översikt) -->
+      <section id="tab-dashboard" class="tab-view active">
+        <!-- KPI Cards Grid -->
+        <div class="kpi-grid">
+          <!-- Revenue Card -->
+          <div class="kpi-card revenue">
+            <div class="kpi-icon">📈</div>
+            <div class="kpi-content">
+              <h3>Nettoomsättning</h3>
+              <span class="kpi-value" id="kpi-revenue">0 kr</span>
+              <span class="kpi-sub" id="kpi-revenue-sub">Konto klass 3</span>
+            </div>
+          </div>
+          
+          <!-- Expenses Card -->
+          <div class="kpi-card expenses">
+            <div class="kpi-icon">📉</div>
+            <div class="kpi-content">
+              <h3>Rörelsekostnader</h3>
+              <span class="kpi-value" id="kpi-expenses">0 kr</span>
+              <span class="kpi-sub" id="kpi-expenses-sub">Konto klass 4-8</span>
+            </div>
+          </div>
+          
+          <!-- Net Profit Card -->
+          <div class="kpi-card profit">
+            <div class="kpi-icon">💰</div>
+            <div class="kpi-content">
+              <h3>Rörelseresultat</h3>
+              <span class="kpi-value" id="kpi-profit">0 kr</span>
+              <span class="kpi-sub" id="kpi-profit-sub">Resultat före skatt</span>
+            </div>
+          </div>
+
+          <!-- Salary Card -->
+          <div class="kpi-card salary">
+            <div class="kpi-icon">👤</div>
+            <div class="kpi-content">
+              <h3>Utbetalda löner</h3>
+              <span class="kpi-value" id="kpi-salary">0 kr</span>
+              <span class="kpi-sub" id="kpi-salary-sub">Konto 7220 & löner</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Charts Section -->
+        <div class="charts-container">
+          <div class="chart-card large">
+            <div class="chart-header">
+              <h3>Finansiell Trend & Kassaflöde</h3>
+              <span class="chart-desc">Omsättning, kostnader och likvida medel per månad</span>
+            </div>
+            <div class="chart-body">
+              <div id="trend-chart"></div>
+            </div>
+          </div>
+          
+          <div class="chart-card">
+            <div class="chart-header">
+              <h3>Kostnadsfördelning</h3>
+              <span class="chart-desc">Största utgiftskategorierna</span>
+            </div>
+            <div class="chart-body">
+              <div id="distribution-chart"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Latest Vouchers Table Summary -->
+        <div class="dashboard-section-header">
+          <h3>Senaste transaktionerna</h3>
+          <button class="text-btn" onclick="document.querySelector('[data-tab=vouchers]').click()">Visa alla</button>
+        </div>
+        <div class="table-card">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Serie & Ver.nr</th>
+                <th>Datum</th>
+                <th>Transaktionstext</th>
+                <th>Konto</th>
+                <th>Kontonamn</th>
+                <th class="number">Debet</th>
+                <th class="number">Kredit</th>
+              </tr>
+            </thead>
+            <tbody id="dashboard-recent-table-body">
+              <!-- Dynamically populated -->
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- VIEW 2: Vouchers (Verifikat) -->
+      <section id="tab-vouchers" class="tab-view">
+        <div class="toolbar">
+          <div class="toolbar-stats">
+            Antal verifikat: <strong id="voucher-count">0</strong> st 
+            <span class="separator">|</span> 
+            Obalanserade: <strong id="unbalanced-count" class="text-success">0</strong> st
+          </div>
+        </div>
+
+        <div class="voucher-list" id="voucher-list-container">
+          <!-- Dynamically populated with expandable voucher cards -->
+        </div>
+      </section>
+
+      <!-- VIEW 3: Ledger (Huvudbok / Konton) -->
+      <section id="tab-ledger" class="tab-view">
+        <div class="toolbar">
+          <div class="toolbar-filters">
+            <button class="filter-chip active" data-type="all">Alla konton</button>
+            <button class="filter-chip" data-type="1">Tillgångar (1xxx)</button>
+            <button class="filter-chip" data-type="2">Skulder & Eget Kapital (2xxx)</button>
+            <button class="filter-chip" data-type="3">Intäkter (3xxx)</button>
+            <button class="filter-chip" data-type="4-8">Kostnader (4xxx-8xxx)</button>
+          </div>
+        </div>
+
+        <div class="table-card">
+          <div class="table-container">
+            <table class="data-table selectable-table">
+              <thead>
+                <tr>
+                  <th>Konto</th>
+                  <th>Kontonamn</th>
+                  <th class="number">Total Debet</th>
+                  <th class="number">Total Kredit</th>
+                  <th class="number">Saldo</th>
+                </tr>
+              </thead>
+              <tbody id="ledger-table-body">
+                <!-- Dynamically populated -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- VIEW 4: Reports (Rapporter) -->
+      <section id="tab-reports" class="tab-view">
+        <div class="report-grid">
+          <!-- Resultaträkning -->
+          <div class="report-card">
+            <div class="report-header">
+              <h3>Resultaträkning (Förenklad)</h3>
+              <p id="report-period-result">Period: -</p>
+            </div>
+            <div class="report-body" id="report-income-statement">
+              <!-- Dynamically populated -->
+            </div>
+          </div>
+
+          <!-- Balansräkning -->
+          <div class="report-card">
+            <div class="report-header">
+              <h3>Balansräkning (Förenklad)</h3>
+              <p id="report-period-balance">Period: Vid räkneskapsårets slut</p>
+            </div>
+            <div class="report-body" id="report-balance-sheet">
+              <!-- Dynamically populated -->
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- VIEW 5: Planning (Skatteplanering) -->
+      <section id="tab-planning" class="tab-view">
+        <!-- Sub-tabs toolbar -->
+        <div class="toolbar" style="margin-bottom: 24px; border-bottom: 1px solid hsl(var(--border-color)); padding-bottom: 16px; flex-shrink: 0;">
+          <div class="toolbar-filters">
+            <button class="filter-chip active" data-subtab="pension">1. Pensionssparande</button>
+            <button class="filter-chip" data-subtab="car">2. Förmånsbil (Kalkyl)</button>
+            <button class="filter-chip" data-subtab="consultant">3. Konsultkalkylator</button>
+          </div>
+        </div>
+
+        <!-- SUBTAB 1: Pensionssparande -->
+        <div id="subtab-pension" class="subtab-view-container active-subtab" style="display: flex; flex-direction: column; gap: 32px;">
+          <div class="planning-grid">
+            <!-- Inputs Column -->
+            <div class="chart-card">
+              <div class="chart-header">
+                <h3>Kalkylator-inställningar</h3>
+                <span class="chart-desc">Justera parametrar för att räkna på dina alternativ</span>
+              </div>
+              
+              <div class="planning-inputs">
+                <div class="input-row-group">
+                  <h4 style="font-size: 0.9rem; margin-bottom: 12px; color: hsl(var(--primary)); text-transform: uppercase;">Investeringsantaganden</h4>
+                  <div class="form-grid">
+                    <div class="form-field">
+                      <label for="plan-amount">Månadssparande (kr/mån):</label>
+                      <input type="number" id="plan-amount" value="8000" min="500" step="500" style="background: hsl(var(--bg-primary)); border: 1px solid hsl(var(--border-color)); color: white; padding: 10px; border-radius: var(--radius-sm); font-family: var(--font-family);">
+                    </div>
+                    <div class="form-field">
+                      <label for="plan-years">Antal sparår (år):</label>
+                      <input type="number" id="plan-years" value="15" min="1" max="40" style="background: hsl(var(--bg-primary)); border: 1px solid hsl(var(--border-color)); color: white; padding: 10px; border-radius: var(--radius-sm); font-family: var(--font-family);">
+                    </div>
+                    <div class="form-field">
+                      <label for="plan-return">Årlig börsavkastning (%):</label>
+                      <input type="number" id="plan-return" value="7.0" min="0" max="20" step="0.5" style="background: hsl(var(--bg-primary)); border: 1px solid hsl(var(--border-color)); color: white; padding: 10px; border-radius: var(--radius-sm); font-family: var(--font-family);">
+                    </div>
+                  </div>
+                </div>
+
+                <div class="input-row-group" style="margin-top: 24px;">
+                  <h4 style="font-size: 0.9rem; margin-bottom: 12px; color: hsl(var(--primary)); text-transform: uppercase;">Skatter vid framtida uttag</h4>
+                  <div class="form-grid">
+                    <div class="form-field">
+                      <label for="plan-tax-pension">Inkomstskatt (Tjänstepension %):</label>
+                      <input type="number" id="plan-tax-pension" value="15" min="0" max="60" style="background: hsl(var(--bg-primary)); border: 1px solid hsl(var(--border-color)); color: white; padding: 10px; border-radius: var(--radius-sm); font-family: var(--font-family);">
+                    </div>
+                    <div class="form-field">
+                      <label for="plan-tax-salary">Inkomstskatt (Seniorlön %):</label>
+                      <input type="number" id="plan-tax-salary" value="15" min="0" max="60" style="background: hsl(var(--bg-primary)); border: 1px solid hsl(var(--border-color)); color: white; padding: 10px; border-radius: var(--radius-sm); font-family: var(--font-family);">
+                    </div>
+                    <div class="form-field">
+                      <label for="plan-tax-div">Utdelningstyp (KF %):</label>
+                      <div class="select-wrapper">
+                        <select id="plan-tax-div" style="background: hsl(var(--bg-primary)); border: 1px solid hsl(var(--border-color)); color: white; padding: 10px; padding-right: 32px; border-radius: var(--radius-sm); font-family: var(--font-family); width: 100%;">
+                          <option value="20" selected>3:12 Utdelning (20 % skatt)</option>
+                          <option value="25">Träda / Vilande bolag (25 % skatt)</option>
+                        </select>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Comparison Table Card -->
+            <div class="chart-card">
+              <div class="chart-header">
+                <h3>Sammanställning & Jämförelse</h3>
+                <span class="chart-desc">Vilket alternativ ger mest pengar kvar privat?</span>
+              </div>
+              
+              <div class="table-container" style="flex-grow: 1; display: flex; flex-direction: column; justify-content: center;">
+                <table class="data-table" style="margin-bottom: 20px;">
+                  <thead>
+                    <tr>
+                      <th>Alternativ</th>
+                      <th class="number">Satt i arbete</th>
+                      <th class="number">Slutvärde (Brutto)</th>
+                      <th class="number">Kvar i plånboken (Netto)</th>
+                    </tr>
+                  </thead>
+                  <tbody id="planning-table-body">
+                    <!-- Dynamically populated -->
+                  </tbody>
+                </table>
+                <div id="planning-winner-alert" class="winner-alert" style="padding: 16px; border-radius: var(--radius-md); font-weight: 600; text-align: center; font-size: 0.95rem;">
+                  <!-- Highlight winner -->
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Chart Section -->
+          <div class="charts-container" style="grid-template-columns: 1fr;">
+            <div class="chart-card">
+              <div class="chart-header">
+                <h3>Resultatutveckling (Netto privat kvar i plånboken)</h3>
+                <span class="chart-desc">Jämförelse av de tre olika alternativen över tid</span>
+              </div>
+              <div class="chart-body">
+                <div id="planning-chart"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Strategy guide card -->
+          <div class="chart-card">
+            <div class="chart-header">
+              <h3>Strategisk analys & vägledning</h3>
+              <span class="chart-desc">Hur ska du tänka baserat på de olika alternativen?</span>
+            </div>
+            <div class="planning-advisor-content" style="display: flex; flex-direction: column; gap: 20px; margin-top: 16px;">
+              <div class="advisor-item" style="display: flex; gap: 16px; padding: 16px; background-color: rgba(255,255,255,0.01); border-radius: var(--radius-md); border: 1px solid rgba(255,255,255,0.03);">
+                <span class="icon" style="font-size: 1.8rem; background-color: rgba(59, 130, 246, 0.1); width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; border-radius: 50%;">💼</span>
+                <div style="flex-grow: 1;">
+                  <strong style="color: white; font-size: 0.95rem; display: block; margin-bottom: 4px;">Alternativ 1: Tjänstepension (Direktavdrag)</strong>
+                  <p style="font-size: 0.85rem; color: hsl(var(--text-muted)); line-height: 1.5;">Detta sparande sker med oskattade medel. Företaget betalar 24.26 % särskild löneskatt istället för 31.42 % sociala avgifter (en direktbesparing på 7.16 %). Skatten skjuts upp tills du tar ut pensionen. Det är extremt fördelaktigt om du har en låg inkomstskatt som pensionär (t.ex. under 15–20 % tack vare det dubbla grundavdraget). Nackdelen är att pengarna är **inlåsta** till 55 års ålder och inte kan återföras till bolaget.</p>
+                </div>
+              </div>
+              
+              <div class="advisor-item" style="display: flex; gap: 16px; padding: 16px; background-color: rgba(255,255,255,0.01); border-radius: var(--radius-md); border: 1px solid rgba(255,255,255,0.03);">
+                <span class="icon" style="font-size: 1.8rem; background-color: rgba(16, 185, 129, 0.1); width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; border-radius: 50%;">💰</span>
+                <div style="flex-grow: 1;">
+                  <strong style="color: white; font-size: 0.95rem; display: block; margin-bottom: 4px;">Alternativ 2: Kapitalförsäkring & Utdelning (3:12)</strong>
+                  <p style="font-size: 0.85rem; color: hsl(var(--text-muted)); line-height: 1.5;">Pengarna beskattas först med bolagsskatt (20.6 %) och växer fritt inuti försäkringen. Du tar ut dem i framtiden som utdelning till 20 % skatt. Detta ger dig **total frihet och likviditet** – pengarna är inte inlåsta. Dock begränsas uttaget av ditt tillgängliga 3:12-utdelningsutrymme. Om vinsterna är mycket stora kan det leda till att kapitalet samlas i bolaget, vilket kan kräva en 5-arig vilande "träda" (25 % skatt) vid pensionering.</p>
+                </div>
+              </div>
+
+              <div class="advisor-item" style="display: flex; gap: 16px; padding: 16px; background-color: rgba(255,255,255,0.01); border-radius: var(--radius-md); border: 1px solid rgba(255,255,255,0.03);">
+                <span class="icon" style="font-size: 1.8rem; background-color: rgba(217, 119, 6, 0.1); width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; border-radius: 50%;">👴</span>
+                <div style="flex-grow: 1;">
+                  <strong style="color: white; font-size: 0.95rem; display: block; margin-bottom: 4px;">Alternativ 3: Kapitalförsäkring & Lön som pensionär</strong>
+                  <p style="font-size: 0.85rem; color: hsl(var(--text-muted)); line-height: 1.5;">Pengarna beskattas med bolagsskatt (20.6 %) och växer i kapitalförsäkringen. När du blir pensionär (från året du fyller 66 eller 67) betalar du ut dem som **lön**. Då sänks bolagets arbetsgivaravgifter kraftigt till endast **10.21 %** (istället för 31.42 %). Tack vare det förhöjda grundavdraget betalar du dessutom mycket låg inkomstskatt privat. Det här alternativet kombinerar **total likviditet och frihet under de aktiva åren** med en extremt låg skattebelastning vid uttaget!</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- SUBTAB 2: Förmånsbil -->
+        <div id="subtab-car" class="subtab-view-container" style="display: none; flex-direction: column; gap: 32px;">
+          <div class="planning-grid">
+            <!-- Inputs Column -->
+            <div class="chart-card">
+              <div class="chart-header">
+                <h3>Bilparametrar</h3>
+                <span class="chart-desc">Ange kostnaderna för förmånsbilen du räknar på</span>
+              </div>
+              
+              <div class="planning-inputs">
+                <div class="input-row-group">
+                  <div class="form-grid" style="grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));">
+                    <div class="form-field">
+                      <label for="car-price-ex-vat">Bilens nypris exkl. moms (kr):</label>
+                      <input type="number" id="car-price-ex-vat" value="503200" min="10000" step="10000" style="background: hsl(var(--bg-primary)); border: 1px solid hsl(var(--border-color)); color: white; padding: 10px; border-radius: var(--radius-sm); font-family: var(--font-family);">
+                    </div>
+                    <div class="form-field">
+                      <label for="car-first-rental-pct">Första förhöjd hyra (%):</label>
+                      <input type="number" id="car-first-rental-pct" value="20" min="0" max="100" step="5" style="background: hsl(var(--bg-primary)); border: 1px solid hsl(var(--border-color)); color: white; padding: 10px; border-radius: var(--radius-sm); font-family: var(--font-family);">
+                    </div>
+                    <div class="form-field">
+                      <label>&nbsp;</label>
+                      <div class="checkbox-container" style="display: flex; align-items: center; gap: 8px; height: 40px; margin-top: auto;">
+                        <input type="checkbox" id="car-spread-first-rental" checked style="width: 20px; height: 20px; accent-color: hsl(var(--primary)); cursor: pointer; margin: 0;">
+                        <label for="car-spread-first-rental" style="cursor: pointer; user-select: none; margin: 0; font-size: 0.85rem; color: white;">Slå ut första förhöjd hyra (36 mån)</label>
+                      </div>
+                    </div>
+                    <div class="form-field">
+                      <label for="car-leasing-ex-vat">Månadsleasing exkl. moms (kr):</label>
+                      <input type="number" id="car-leasing-ex-vat" value="3495" min="500" step="100" style="background: hsl(var(--bg-primary)); border: 1px solid hsl(var(--border-color)); color: white; padding: 10px; border-radius: var(--radius-sm); font-family: var(--font-family);">
+                    </div>
+                    <div class="form-field">
+                      <label for="car-benefit">Förmånsvärde brutto/mån (kr):</label>
+                      <input type="number" id="car-benefit" value="5597" min="1000" step="100" style="background: hsl(var(--bg-primary)); border: 1px solid hsl(var(--border-color)); color: white; padding: 10px; border-radius: var(--radius-sm); font-family: var(--font-family);">
+                    </div>
+                    <div class="form-field">
+                      <label for="car-other-ex-vat">Drift exkl. moms (försäkring, service, skatt) (kr/mån):</label>
+                      <input type="number" id="car-other-ex-vat" value="1500" min="0" step="100" style="background: hsl(var(--bg-primary)); border: 1px solid hsl(var(--border-color)); color: white; padding: 10px; border-radius: var(--radius-sm); font-family: var(--font-family);">
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Comparison Table Card -->
+            <div class="chart-card">
+              <div class="chart-header">
+                <h3>Jämförelse: Förmånsbil vs Privathyrd</h3>
+                <span class="chart-desc">Köpkraftskostnad per månad för dig som ensam ägare</span>
+              </div>
+              
+              <div class="table-container" style="flex-grow: 1; display: flex; flex-direction: column; justify-content: center;">
+                <table class="data-table" style="margin-bottom: 20px;">
+                  <thead>
+                    <tr>
+                      <th>Kategori</th>
+                      <th class="number">Förmånsbil (Nettolön)</th>
+                      <th class="number">Privatägd/hyrd bil</th>
+                    </tr>
+                  </thead>
+                  <tbody id="car-table-body">
+                    <!-- Dynamically populated -->
+                  </tbody>
+                </table>
+                <div id="car-winner-alert" class="winner-alert" style="padding: 16px; border-radius: var(--radius-md); font-weight: 600; text-align: center; font-size: 0.95rem;">
+                  <!-- Highlight winner -->
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Strategy guide card for Car -->
+          <div class="chart-card">
+            <div class="chart-header">
+              <h3>💡 Hur nettolöneavdrag sparar pengar åt dig</h3>
+              <span class="chart-desc">Mekanismen bakom den låga kostnaden</span>
+            </div>
+            <div style="font-size: 0.9rem; color: hsl(var(--text-muted)); line-height: 1.6; display: flex; flex-direction: column; gap: 12px; margin-top: 12px;">
+              <p>Som ensamägare av ett aktiebolag är ett **nettolöneavdrag** (att du betalar för bilförmånen med dina skattade, privata pengar till ditt eget bolag) extremt effektivt:</p>
+              <ul style="margin-left: 20px; display: flex; flex-direction: column; gap: 8px;">
+                <li><strong>Minskar förmånsvärdet till 0 kr:</strong> Genom att göra ett nettolöneavdrag motsvarande förmånsvärdet slipper du betala privat inkomstskatt på förmånen.</li>
+                <li><strong>Slipper arbetsgivaravgifter:</strong> Eftersom förmånsvärdet reduceras till 0 kr behöver ditt företag inte betala 31.42 % i arbetsgivaravgifter på förmånen.</li>
+                <li><strong>Pengarna stannar i bolaget:</strong> Din privata betalning för förmånen går direkt in på ditt företags bankkonto. Eftersom pengarna är kvar i bolaget kan du senare dela ut dem till dig själv till endast **20 % utdelningsskatt**! Din faktiska, privata nettokostnad för betalningen blir därför bara <strong>36.48 %</strong> av beloppet!</li>
+                <li><strong>Avdragsgill moms och drift:</strong> Bolaget betalar och drar av för bilens faktiska kostnader (leasing, service, försäkring, däck). Bolaget får dessutom göra avdrag för 50 % av leasingmomsen.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- SUBTAB 3: Konsultkalkylator -->
+        <div id="subtab-consultant" class="subtab-view-container" style="display: none; flex-direction: column; gap: 32px;">
+          <div class="planning-grid">
+            <!-- Inputs Column -->
+            <div class="chart-card">
+              <div class="chart-header">
+                <h3>Konsultparametrar</h3>
+                <span class="chart-desc">Justera ditt timarvode och beläggning för att se resultatet</span>
+              </div>
+              
+              <div class="planning-inputs">
+                <div class="input-row-group">
+                  <h4 style="font-size: 0.85rem; margin-bottom: 12px; color: hsl(var(--primary)); text-transform: uppercase;">Faktureringsparametrar</h4>
+                  <div class="form-grid" style="grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));">
+                    <div class="form-field">
+                      <label for="con-rate">Timarvode (kr/h):</label>
+                      <input type="number" id="con-rate" value="1050" min="500" step="50" style="background: hsl(var(--bg-primary)); border: 1px solid hsl(var(--border-color)); color: white; padding: 10px; border-radius: var(--radius-sm); font-family: var(--font-family);">
+                    </div>
+                    <div class="form-field">
+                      <label for="con-hours">Fakturerade timmar / månad:</label>
+                      <input type="number" id="con-hours" value="140" min="10" step="10" style="background: hsl(var(--bg-primary)); border: 1px solid hsl(var(--border-color)); color: white; padding: 10px; border-radius: var(--radius-sm); font-family: var(--font-family);">
+                    </div>
+                    <div class="form-field">
+                      <label for="con-months">Fakturerade månader / år:</label>
+                      <input type="number" id="con-months" value="11" min="1" max="12" style="background: hsl(var(--bg-primary)); border: 1px solid hsl(var(--border-color)); color: white; padding: 10px; border-radius: var(--radius-sm); font-family: var(--font-family);">
+                    </div>
+                    <div class="form-field">
+                      <label for="con-expenses">Övriga driftskostnader (kr/mån):</label>
+                      <input type="number" id="con-expenses" value="5000" min="0" step="500" style="background: hsl(var(--bg-primary)); border: 1px solid hsl(var(--border-color)); color: white; padding: 10px; border-radius: var(--radius-sm); font-family: var(--font-family);">
+                    </div>
+                  </div>
+                </div>
+
+                <div class="input-row-group" style="margin-top: 24px;">
+                  <h4 style="font-size: 0.85rem; margin-bottom: 12px; color: hsl(var(--primary)); text-transform: uppercase;">Egna Uttag & Sparande</h4>
+                  <div class="form-grid" style="grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));">
+                    <div class="form-field">
+                      <label for="con-salary">Önskad månadslön brutto (kr/mån):</label>
+                      <input type="number" id="con-salary" value="51250" min="0" step="1000" style="background: hsl(var(--bg-primary)); border: 1px solid hsl(var(--border-color)); color: white; padding: 10px; border-radius: var(--radius-sm); font-family: var(--font-family);">
+                    </div>
+                    <div class="form-field">
+                      <label for="con-dividend">Planerad årlig utdelning (kr/år):</label>
+                      <input type="number" id="con-dividend" value="322000" min="0" step="10000" style="background: hsl(var(--bg-primary)); border: 1px solid hsl(var(--border-color)); color: white; padding: 10px; border-radius: var(--radius-sm); font-family: var(--font-family);">
+                    </div>
+                    <div class="form-field">
+                      <label for="con-pension">Tjänstepension (kr/mån):</label>
+                      <input type="number" id="con-pension" value="3000" min="0" step="500" style="background: hsl(var(--bg-primary)); border: 1px solid hsl(var(--border-color)); color: white; padding: 10px; border-radius: var(--radius-sm); font-family: var(--font-family);">
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Financial Output Card -->
+            <div class="chart-card">
+              <div class="chart-header">
+                <h3>Företagets resultat & privat uttag</h3>
+                <span class="chart-desc">Skatteoptimerat flöde baserat på din fakturering</span>
+              </div>
+              
+              <div class="table-container" style="flex-grow: 1; display: flex; flex-direction: column; justify-content: center;">
+                <table class="data-table" style="margin-bottom: 20px;">
+                  <thead>
+                    <tr>
+                      <th>Kategori</th>
+                      <th class="number">Före skatt (Bolag)</th>
+                      <th class="number">Efter skatt (Privat)</th>
+                    </tr>
+                  </thead>
+                  <tbody id="con-table-body">
+                    <!-- Dynamically populated -->
+                  </tbody>
+                </table>
+                <div id="con-summary-alert" class="winner-alert" style="padding: 16px; border-radius: var(--radius-md); font-weight: 600; text-align: center; font-size: 0.95rem; background-color: rgba(59, 130, 246, 0.08); border-color: hsl(var(--primary));">
+                  <!-- Dynamic summary -->
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Consultant simulation guide -->
+          <div class="chart-card">
+            <div class="chart-header">
+              <h3>🔍 Strategisk analys för ditt konsultbolag</h3>
+              <span class="chart-desc">Hur beläggning och arvodesändringar påverkar din vinst och buffer</span>
+            </div>
+            <div style="font-size: 0.9rem; color: hsl(var(--text-muted)); line-height: 1.6; display: flex; flex-direction: column; gap: 12px; margin-top: 12px;">
+              <p>Om ensamkonsult är din ekonomi extremt skalbar. Med ett timarvode över 1 000 kr uppstår snabbt en stor övervinst i bolaget eftersom de fasta kostnaderna ofta är låga. Din kalkyl visar att:</p>
+              <ul style="margin-left: 20px; display: flex; flex-direction: column; gap: 8px;">
+                <li><strong>Skatteoptimalt tak nås snabbt:</strong> När du fakturerar runt 1.3M–1.5M kr per år kan du ta ut maximal lön upp till brytpunkten samt maximal utdelning enligt huvudregeln. </li>
+                <li><strong>Bolagsbufferten växer snabbt:</strong> All fakturering utöver detta skatteoptimala uttag ackumuleras i bolaget som ett kassaöverskott (buffer). Detta är det perfekta kapitalet att placera i en **Kapitalförsäkring** för att bygga upp en trygg krigskassa (t.ex. för framtida ledigheter, pension eller expansion).</li>
+                <li><strong>Tålighet mot ledighet:</strong> Genom att simulera färre fakturerade månader (t.ex. 9 eller 10 månader) ser du direkt att din ekonomi förblir urstark. Företaget har gott om utrymme för att du ska kunna ta 2–3 månaders sammanhängande ledighet om året utan att kompromissa med din optimala lön eller din utdelning!</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- Account Ledger Detail Modal -->
+  <div id="account-detail-modal" class="modal">
+    <div class="modal-content glass-card">
+      <div class="modal-header">
+        <div>
+          <h2 id="modal-account-title">Konto 1930</h2>
+          <p id="modal-account-desc">Företagskonto</p>
+        </div>
+        <button class="close-btn" id="modal-close-btn">&times;</button>
+      </div>
+      
+      <div class="modal-stats">
+        <div class="stat-box">
+          <span class="label">Total Debet</span>
+          <span class="value text-success" id="modal-debit-total">0 kr</span>
+        </div>
+        <div class="stat-box">
+          <span class="label">Total Kredit</span>
+          <span class="value text-danger" id="modal-credit-total">0 kr</span>
+        </div>
+        <div class="stat-box">
+          <span class="label">Aktuellt Saldo</span>
+          <span class="value" id="modal-balance">0 kr</span>
+        </div>
+      </div>
+
+      <div class="modal-body table-container">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Verifikat</th>
+              <th>Datum</th>
+              <th>Transaktionstext</th>
+              <th class="number">Debet</th>
+              <th class="number">Kredit</th>
+              <th class="number">Löpande Saldo</th>
+            </tr>
+          </thead>
+          <tbody id="modal-table-body">
+            <!-- Dynamically populated -->
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- App Logic script -->
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
